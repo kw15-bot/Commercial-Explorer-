@@ -1195,6 +1195,52 @@
     "thumbnail_url": null,
     "type": "optical"
   },
+  "MGP:1f3358e7-412a-42e7-9c61-1e5473f8e710-inv": {
+    "cloud_cover": null,
+    "datetime": "2026-11-28T06:57:28.446011Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            101.97225,
+            38.991175
+          ],
+          [
+            102.208567,
+            38.991175
+          ],
+          [
+            102.208567,
+            40.01708
+          ],
+          [
+            101.97225,
+            40.01708
+          ],
+          [
+            101.97225,
+            38.991175
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "1f3358e7-412a-42e7-9c61-1e5473f8e710-inv",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01-intrack-stereo/items/1f3358e7-412a-42e7-9c61-1e5473f8e710-inv",
+    "name": "1f3358e7-412a-42e7-9c61-1e5473f8e710-inv",
+    "sensor": "-",
+    "source": "MGP",
+    "thumbnail_url": null,
+    "type": "optical"
+  },
   "MGP:1fd1caae-5a16-4e22-bfcd-2fa80de220c5-inv": {
     "cloud_cover": null,
     "datetime": "2026-11-10T07:18:48.333196Z",
@@ -1512,6 +1558,52 @@
     ],
     "metadata_url": "https://api.maxar.com/discovery/v1/collections/ge01-intrack-stereo/items/27f44f19-458c-43f5-9aa9-5f0a68666622-inv",
     "name": "27f44f19-458c-43f5-9aa9-5f0a68666622-inv",
+    "sensor": "-",
+    "source": "MGP",
+    "thumbnail_url": null,
+    "type": "optical"
+  },
+  "MGP:29541870-7b48-4402-a0ff-ac4fe7a180ee-inv": {
+    "cloud_cover": null,
+    "datetime": "2026-11-28T06:56:32.395696Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            102.968912,
+            42.990075
+          ],
+          [
+            103.228255,
+            42.990075
+          ],
+          [
+            103.228255,
+            44.014201
+          ],
+          [
+            102.968912,
+            44.014201
+          ],
+          [
+            102.968912,
+            42.990075
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "29541870-7b48-4402-a0ff-ac4fe7a180ee-inv",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01-intrack-stereo/items/29541870-7b48-4402-a0ff-ac4fe7a180ee-inv",
+    "name": "29541870-7b48-4402-a0ff-ac4fe7a180ee-inv",
     "sensor": "-",
     "source": "MGP",
     "thumbnail_url": null,
@@ -2064,6 +2156,52 @@
     ],
     "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01-intrack-stereo/items/34f43719-23a7-4408-9754-e4f0b28be453-inv",
     "name": "34f43719-23a7-4408-9754-e4f0b28be453-inv",
+    "sensor": "-",
+    "source": "MGP",
+    "thumbnail_url": null,
+    "type": "optical"
+  },
+  "MGP:3597e0d2-e4e4-464a-8004-d11532105d1e-inv": {
+    "cloud_cover": null,
+    "datetime": "2026-11-28T03:17:12.153660Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            113.736111,
+            30.483053
+          ],
+          [
+            113.925033,
+            30.483053
+          ],
+          [
+            113.925033,
+            32.019383
+          ],
+          [
+            113.736111,
+            32.019383
+          ],
+          [
+            113.736111,
+            30.483053
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "3597e0d2-e4e4-464a-8004-d11532105d1e-inv",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02-intrack-stereo/items/3597e0d2-e4e4-464a-8004-d11532105d1e-inv",
+    "name": "3597e0d2-e4e4-464a-8004-d11532105d1e-inv",
     "sensor": "-",
     "source": "MGP",
     "thumbnail_url": null,
@@ -3541,6 +3679,52 @@
     "thumbnail_url": null,
     "type": "optical"
   },
+  "MGP:492c2e83-e660-473e-9e9a-6f4efb5b3222-inv": {
+    "cloud_cover": null,
+    "datetime": "2026-11-28T06:58:22.995991Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            101.273856,
+            34.982664
+          ],
+          [
+            101.49395,
+            34.982664
+          ],
+          [
+            101.49395,
+            36.013877
+          ],
+          [
+            101.273856,
+            36.013877
+          ],
+          [
+            101.273856,
+            34.982664
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "492c2e83-e660-473e-9e9a-6f4efb5b3222-inv",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01-intrack-stereo/items/492c2e83-e660-473e-9e9a-6f4efb5b3222-inv",
+    "name": "492c2e83-e660-473e-9e9a-6f4efb5b3222-inv",
+    "sensor": "-",
+    "source": "MGP",
+    "thumbnail_url": null,
+    "type": "optical"
+  },
   "MGP:49625f31-6bf6-414b-b86d-adb6315cb93b-inv": {
     "cloud_cover": null,
     "datetime": "2026-11-07T05:32:38.290661Z",
@@ -4180,6 +4364,52 @@
     ],
     "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02-intrack-stereo/items/520a00f5-3b6e-4980-81c1-360f05147f33-inv",
     "name": "520a00f5-3b6e-4980-81c1-360f05147f33-inv",
+    "sensor": "-",
+    "source": "MGP",
+    "thumbnail_url": null,
+    "type": "optical"
+  },
+  "MGP:5247e51a-f619-452e-b3b9-b19413dfcfae-inv": {
+    "cloud_cover": null,
+    "datetime": "2026-11-28T08:30:33.747243Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            81.772304,
+            43.503899
+          ],
+          [
+            81.997787,
+            43.503899
+          ],
+          [
+            81.997787,
+            44.014264
+          ],
+          [
+            81.772304,
+            44.014264
+          ],
+          [
+            81.772304,
+            43.503899
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "5247e51a-f619-452e-b3b9-b19413dfcfae-inv",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01-intrack-stereo/items/5247e51a-f619-452e-b3b9-b19413dfcfae-inv",
+    "name": "5247e51a-f619-452e-b3b9-b19413dfcfae-inv",
     "sensor": "-",
     "source": "MGP",
     "thumbnail_url": null,
@@ -7221,6 +7451,52 @@
     "thumbnail_url": null,
     "type": "optical"
   },
+  "MGP:8454dc14-2a0a-414d-b25d-b5a4eb447547-inv": {
+    "cloud_cover": null,
+    "datetime": "2026-11-28T06:55:36.445885Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            105.987184,
+            44.996128
+          ],
+          [
+            106.213585,
+            44.996128
+          ],
+          [
+            106.213585,
+            46.010811
+          ],
+          [
+            105.987184,
+            46.010811
+          ],
+          [
+            105.987184,
+            44.996128
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "8454dc14-2a0a-414d-b25d-b5a4eb447547-inv",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01-intrack-stereo/items/8454dc14-2a0a-414d-b25d-b5a4eb447547-inv",
+    "name": "8454dc14-2a0a-414d-b25d-b5a4eb447547-inv",
+    "sensor": "-",
+    "source": "MGP",
+    "thumbnail_url": null,
+    "type": "optical"
+  },
   "MGP:84f83723-3242-457e-ab97-31c8e3a3f8bf-inv": {
     "cloud_cover": null,
     "datetime": "2026-11-08T08:01:12.188432Z",
@@ -7308,6 +7584,52 @@
     ],
     "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01-intrack-stereo/items/853ef6e6-4d63-433c-8135-7a6c3e4275eb-inv",
     "name": "853ef6e6-4d63-433c-8135-7a6c3e4275eb-inv",
+    "sensor": "-",
+    "source": "MGP",
+    "thumbnail_url": null,
+    "type": "optical"
+  },
+  "MGP:85494103-64d7-4c71-8981-076200a8c979-inv": {
+    "cloud_cover": null,
+    "datetime": "2026-11-28T06:58:38.846236Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            100.97061,
+            34.985891
+          ],
+          [
+            101.200464,
+            34.985891
+          ],
+          [
+            101.200464,
+            36.017459
+          ],
+          [
+            100.97061,
+            36.017459
+          ],
+          [
+            100.97061,
+            34.985891
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "85494103-64d7-4c71-8981-076200a8c979-inv",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01-intrack-stereo/items/85494103-64d7-4c71-8981-076200a8c979-inv",
+    "name": "85494103-64d7-4c71-8981-076200a8c979-inv",
     "sensor": "-",
     "source": "MGP",
     "thumbnail_url": null,
@@ -7773,6 +8095,52 @@
     "thumbnail_url": null,
     "type": "optical"
   },
+  "MGP:8b490449-8758-4456-add2-aa2bbe652ccd-inv": {
+    "cloud_cover": null,
+    "datetime": "2026-11-28T03:15:38.703334Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            114.540597,
+            36.490437
+          ],
+          [
+            114.732846,
+            36.490437
+          ],
+          [
+            114.732846,
+            38.013634
+          ],
+          [
+            114.540597,
+            38.013634
+          ],
+          [
+            114.540597,
+            36.490437
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "8b490449-8758-4456-add2-aa2bbe652ccd-inv",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02-intrack-stereo/items/8b490449-8758-4456-add2-aa2bbe652ccd-inv",
+    "name": "8b490449-8758-4456-add2-aa2bbe652ccd-inv",
+    "sensor": "-",
+    "source": "MGP",
+    "thumbnail_url": null,
+    "type": "optical"
+  },
   "MGP:8b8aa638-4a8c-48fa-bfd6-debc8d8ce9b3-inv": {
     "cloud_cover": null,
     "datetime": "2026-11-07T06:48:15.191070Z",
@@ -7952,6 +8320,52 @@
     ],
     "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01-intrack-stereo/items/91015b86-9b5e-4886-8ce0-a4c35384de2d-inv",
     "name": "91015b86-9b5e-4886-8ce0-a4c35384de2d-inv",
+    "sensor": "-",
+    "source": "MGP",
+    "thumbnail_url": null,
+    "type": "optical"
+  },
+  "MGP:91335667-ec7a-4d26-8f8c-0c3fbe35cd56-inv": {
+    "cloud_cover": null,
+    "datetime": "2026-11-28T08:30:52.445816Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            80.943073,
+            42.994097
+          ],
+          [
+            81.175795,
+            42.994097
+          ],
+          [
+            81.175795,
+            44.014556
+          ],
+          [
+            80.943073,
+            44.014556
+          ],
+          [
+            80.943073,
+            42.994097
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "91335667-ec7a-4d26-8f8c-0c3fbe35cd56-inv",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01-intrack-stereo/items/91335667-ec7a-4d26-8f8c-0c3fbe35cd56-inv",
+    "name": "91335667-ec7a-4d26-8f8c-0c3fbe35cd56-inv",
     "sensor": "-",
     "source": "MGP",
     "thumbnail_url": null,
@@ -8642,6 +9056,52 @@
     ],
     "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01-intrack-stereo/items/9894507e-6728-4003-aa5d-49e560510b5a-inv",
     "name": "9894507e-6728-4003-aa5d-49e560510b5a-inv",
+    "sensor": "-",
+    "source": "MGP",
+    "thumbnail_url": null,
+    "type": "optical"
+  },
+  "MGP:9a087c3a-b27f-467f-9dc8-b6d4f3ed3cd2-inv": {
+    "cloud_cover": null,
+    "datetime": "2026-11-28T03:20:23.903541Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            109.759642,
+            20.490683
+          ],
+          [
+            109.918791,
+            20.490683
+          ],
+          [
+            109.918791,
+            22.012555
+          ],
+          [
+            109.759642,
+            22.012555
+          ],
+          [
+            109.759642,
+            20.490683
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "9a087c3a-b27f-467f-9dc8-b6d4f3ed3cd2-inv",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02-intrack-stereo/items/9a087c3a-b27f-467f-9dc8-b6d4f3ed3cd2-inv",
+    "name": "9a087c3a-b27f-467f-9dc8-b6d4f3ed3cd2-inv",
     "sensor": "-",
     "source": "MGP",
     "thumbnail_url": null,
@@ -60213,6 +60673,1432 @@
     "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102431910/assets/collections/dg-archive/assets/browse/B020001102431910.browse.tif",
     "type": "optical"
   },
+  "MGP:B02000110244CF10": {
+    "cloud_cover": 9.515966921514828,
+    "datetime": "2026-11-28T05:24:00.496005Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            125.844405,
+            38.707072
+          ],
+          [
+            126.08202,
+            38.707072
+          ],
+          [
+            126.08202,
+            38.935694
+          ],
+          [
+            125.844405,
+            38.935694
+          ],
+          [
+            125.844405,
+            38.707072
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B02000110244CF10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B02000110244CF10",
+    "name": "B02000110244CF10",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B02000110244CF10/assets/collections/dg-archive/assets/browse/B02000110244CF10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B02000110244D610": {
+    "cloud_cover": 0.8843887560053952,
+    "datetime": "2026-11-28T05:27:13.546594Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            121.437147,
+            25.014358
+          ],
+          [
+            121.665037,
+            25.014358
+          ],
+          [
+            121.665037,
+            25.212935
+          ],
+          [
+            121.437147,
+            25.212935
+          ],
+          [
+            121.437147,
+            25.014358
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B02000110244D610",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B02000110244D610",
+    "name": "B02000110244D610",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B02000110244D610/assets/collections/dg-archive/assets/browse/B02000110244D610.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B02000110244D710": {
+    "cloud_cover": 75.58670634790754,
+    "datetime": "2026-11-28T05:26:52.196353Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            122.320182,
+            24.487621
+          ],
+          [
+            122.523781,
+            24.487621
+          ],
+          [
+            122.523781,
+            25.517234
+          ],
+          [
+            122.320182,
+            25.517234
+          ],
+          [
+            122.320182,
+            24.487621
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B02000110244D710",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B02000110244D710",
+    "name": "B02000110244D710",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B02000110244D710/assets/collections/dg-archive/assets/browse/B02000110244D710.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B02000110244D910": {
+    "cloud_cover": 81.49414187722867,
+    "datetime": "2026-11-28T05:27:29.896504Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            122.316613,
+            24.476201
+          ],
+          [
+            122.52681,
+            24.476201
+          ],
+          [
+            122.52681,
+            25.539122
+          ],
+          [
+            122.316613,
+            25.539122
+          ],
+          [
+            122.316613,
+            24.476201
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B02000110244D910",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B02000110244D910",
+    "name": "B02000110244D910",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B02000110244D910/assets/collections/dg-archive/assets/browse/B02000110244D910.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B020001102451410": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T07:01:20.696101Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            99.680231,
+            25.489024
+          ],
+          [
+            99.862192,
+            25.489024
+          ],
+          [
+            99.862192,
+            25.762983
+          ],
+          [
+            99.680231,
+            25.762983
+          ],
+          [
+            99.680231,
+            25.489024
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B020001102451410",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102451410",
+    "name": "B020001102451410",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102451410/assets/collections/dg-archive/assets/browse/B020001102451410.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B020001102451510": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T07:00:32.646033Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            103.89356,
+            27.979817
+          ],
+          [
+            104.134447,
+            27.979817
+          ],
+          [
+            104.134447,
+            28.520511
+          ],
+          [
+            103.89356,
+            28.520511
+          ],
+          [
+            103.89356,
+            27.979817
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B020001102451510",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102451510",
+    "name": "B020001102451510",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102451510/assets/collections/dg-archive/assets/browse/B020001102451510.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B020001102451610": {
+    "cloud_cover": 0.4979471418930624,
+    "datetime": "2026-11-28T06:59:48.946631Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            101.987386,
+            28.985788
+          ],
+          [
+            102.19307,
+            28.985788
+          ],
+          [
+            102.19307,
+            29.529817
+          ],
+          [
+            101.987386,
+            29.529817
+          ],
+          [
+            101.987386,
+            28.985788
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B020001102451610",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102451610",
+    "name": "B020001102451610",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102451610/assets/collections/dg-archive/assets/browse/B020001102451610.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B020001102451710": {
+    "cloud_cover": 0.3650292805702625,
+    "datetime": "2026-11-28T06:59:58.346878Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            102.154729,
+            28.975101
+          ],
+          [
+            102.354677,
+            28.975101
+          ],
+          [
+            102.354677,
+            29.511977
+          ],
+          [
+            102.154729,
+            29.511977
+          ],
+          [
+            102.154729,
+            28.975101
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B020001102451710",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102451710",
+    "name": "B020001102451710",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102451710/assets/collections/dg-archive/assets/browse/B020001102451710.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B020001102451810": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T07:00:15.896121Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            103.54522,
+            27.956871
+          ],
+          [
+            103.774075,
+            27.956871
+          ],
+          [
+            103.774075,
+            28.54675
+          ],
+          [
+            103.54522,
+            28.54675
+          ],
+          [
+            103.54522,
+            27.956871
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B020001102451810",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102451810",
+    "name": "B020001102451810",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102451810/assets/collections/dg-archive/assets/browse/B020001102451810.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B020001102451910": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T07:00:47.545945Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            103.276539,
+            28.479167
+          ],
+          [
+            103.514378,
+            28.479167
+          ],
+          [
+            103.514378,
+            29.035584
+          ],
+          [
+            103.276539,
+            29.035584
+          ],
+          [
+            103.276539,
+            28.479167
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B020001102451910",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102451910",
+    "name": "B020001102451910",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102451910/assets/collections/dg-archive/assets/browse/B020001102451910.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B020001102452110": {
+    "cloud_cover": 0.0011489585415389398,
+    "datetime": "2026-11-28T06:55:36.445885Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            105.976842,
+            44.990525
+          ],
+          [
+            106.224852,
+            44.990525
+          ],
+          [
+            106.224852,
+            46.020142
+          ],
+          [
+            105.976842,
+            46.020142
+          ],
+          [
+            105.976842,
+            44.990525
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B020001102452110",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102452110",
+    "name": "B020001102452110",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102452110/assets/collections/dg-archive/assets/browse/B020001102452110.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B020001102452210": {
+    "cloud_cover": 0.0017160284328864692,
+    "datetime": "2026-11-28T06:55:59.246126Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            105.987184,
+            44.996128
+          ],
+          [
+            106.213588,
+            44.996128
+          ],
+          [
+            106.213588,
+            46.010811
+          ],
+          [
+            105.987184,
+            46.010811
+          ],
+          [
+            105.987184,
+            44.996128
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B020001102452210",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102452210",
+    "name": "B020001102452210",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102452210/assets/collections/dg-archive/assets/browse/B020001102452210.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B020001102452310": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T06:56:32.395696Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            102.968912,
+            42.987944
+          ],
+          [
+            103.228255,
+            42.987944
+          ],
+          [
+            103.228255,
+            44.014379
+          ],
+          [
+            102.968912,
+            44.014379
+          ],
+          [
+            102.968912,
+            42.987944
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B020001102452310",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102452310",
+    "name": "B020001102452310",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102452310/assets/collections/dg-archive/assets/browse/B020001102452310.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B020001102452410": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T07:01:28.296014Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            99.512116,
+            25.488751
+          ],
+          [
+            99.695351,
+            25.488751
+          ],
+          [
+            99.695351,
+            25.762693
+          ],
+          [
+            99.512116,
+            25.762693
+          ],
+          [
+            99.512116,
+            25.488751
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B020001102452410",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102452410",
+    "name": "B020001102452410",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102452410/assets/collections/dg-archive/assets/browse/B020001102452410.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B020001102452510": {
+    "cloud_cover": 0.11956275300505574,
+    "datetime": "2026-11-28T07:02:15.346584Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            101.680835,
+            20.465441
+          ],
+          [
+            101.889906,
+            20.465441
+          ],
+          [
+            101.889906,
+            20.785462
+          ],
+          [
+            101.680835,
+            20.785462
+          ],
+          [
+            101.680835,
+            20.465441
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B020001102452510",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102452510",
+    "name": "B020001102452510",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102452510/assets/collections/dg-archive/assets/browse/B020001102452510.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B020001102452610": {
+    "cloud_cover": 0.029970654776249963,
+    "datetime": "2026-11-28T07:00:57.946192Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            103.075114,
+            28.463636
+          ],
+          [
+            103.30722,
+            28.463636
+          ],
+          [
+            103.30722,
+            29.041996
+          ],
+          [
+            103.075114,
+            29.041996
+          ],
+          [
+            103.075114,
+            28.463636
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B020001102452610",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102452610",
+    "name": "B020001102452610",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102452610/assets/collections/dg-archive/assets/browse/B020001102452610.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B020001102452710": {
+    "cloud_cover": 0.0058505814933986254,
+    "datetime": "2026-11-28T06:57:04.046600Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            102.965419,
+            42.977197
+          ],
+          [
+            103.229491,
+            42.977197
+          ],
+          [
+            103.229491,
+            44.037516
+          ],
+          [
+            102.965419,
+            44.037516
+          ],
+          [
+            102.965419,
+            42.977197
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B020001102452710",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102452710",
+    "name": "B020001102452710",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102452710/assets/collections/dg-archive/assets/browse/B020001102452710.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B020001102452810": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T06:57:28.446011Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            101.968109,
+            38.98213
+          ],
+          [
+            102.212926,
+            38.98213
+          ],
+          [
+            102.212926,
+            40.02169
+          ],
+          [
+            101.968109,
+            40.02169
+          ],
+          [
+            101.968109,
+            38.98213
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B020001102452810",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102452810",
+    "name": "B020001102452810",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102452810/assets/collections/dg-archive/assets/browse/B020001102452810.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B020001102452910": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T06:57:52.345918Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            101.972224,
+            38.988171
+          ],
+          [
+            102.208567,
+            38.988171
+          ],
+          [
+            102.208567,
+            40.024245
+          ],
+          [
+            101.972224,
+            40.024245
+          ],
+          [
+            101.972224,
+            38.988171
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B020001102452910",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102452910",
+    "name": "B020001102452910",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102452910/assets/collections/dg-archive/assets/browse/B020001102452910.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B020001102452A10": {
+    "cloud_cover": 0.002786468576431034,
+    "datetime": "2026-11-28T06:58:22.995991Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            101.263812,
+            34.945573
+          ],
+          [
+            101.509542,
+            34.945573
+          ],
+          [
+            101.509542,
+            36.014963
+          ],
+          [
+            101.263812,
+            36.014963
+          ],
+          [
+            101.263812,
+            34.945573
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B020001102452A10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102452A10",
+    "name": "B020001102452A10",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102452A10/assets/collections/dg-archive/assets/browse/B020001102452A10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B020001102452B10": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T06:58:38.846236Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            100.97061,
+            34.985356
+          ],
+          [
+            101.200464,
+            34.985356
+          ],
+          [
+            101.200464,
+            36.017488
+          ],
+          [
+            100.97061,
+            36.017488
+          ],
+          [
+            100.97061,
+            34.985356
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B020001102452B10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102452B10",
+    "name": "B020001102452B10",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102452B10/assets/collections/dg-archive/assets/browse/B020001102452B10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B020001102452C10": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T06:59:14.296057Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            100.966548,
+            34.969036
+          ],
+          [
+            101.202341,
+            34.969036
+          ],
+          [
+            101.202341,
+            36.047033
+          ],
+          [
+            100.966548,
+            36.047033
+          ],
+          [
+            100.966548,
+            34.969036
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B020001102452C10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102452C10",
+    "name": "B020001102452C10",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102452C10/assets/collections/dg-archive/assets/browse/B020001102452C10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B020001102452D10": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T06:58:54.495814Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            101.272521,
+            34.982664
+          ],
+          [
+            101.49395,
+            34.982664
+          ],
+          [
+            101.49395,
+            36.028909
+          ],
+          [
+            101.272521,
+            36.028909
+          ],
+          [
+            101.272521,
+            34.982664
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B020001102452D10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102452D10",
+    "name": "B020001102452D10",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102452D10/assets/collections/dg-archive/assets/browse/B020001102452D10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B020001102453510": {
+    "cloud_cover": 35.58939614093182,
+    "datetime": "2026-11-28T08:30:33.745909Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            81.762509,
+            43.499048
+          ],
+          [
+            82.007146,
+            43.499048
+          ],
+          [
+            82.007146,
+            44.023416
+          ],
+          [
+            81.762509,
+            44.023416
+          ],
+          [
+            81.762509,
+            43.499048
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B020001102453510",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102453510",
+    "name": "B020001102453510",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102453510/assets/collections/dg-archive/assets/browse/B020001102453510.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B020001102453610": {
+    "cloud_cover": 90.88373598257202,
+    "datetime": "2026-11-28T08:30:52.445816Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            80.943073,
+            42.994097
+          ],
+          [
+            81.175795,
+            42.994097
+          ],
+          [
+            81.175795,
+            44.014893
+          ],
+          [
+            80.943073,
+            44.014893
+          ],
+          [
+            80.943073,
+            42.994097
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B020001102453610",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102453610",
+    "name": "B020001102453610",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102453610/assets/collections/dg-archive/assets/browse/B020001102453610.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B020001102453710": {
+    "cloud_cover": 30.289354293569136,
+    "datetime": "2026-11-28T08:31:20.895721Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            81.772304,
+            43.503899
+          ],
+          [
+            81.997787,
+            43.503899
+          ],
+          [
+            81.997787,
+            44.014264
+          ],
+          [
+            81.772304,
+            44.014264
+          ],
+          [
+            81.772304,
+            43.503899
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B020001102453710",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102453710",
+    "name": "B020001102453710",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102453710/assets/collections/dg-archive/assets/browse/B020001102453710.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B020001102453810": {
+    "cloud_cover": 90.00492712705666,
+    "datetime": "2026-11-28T08:31:41.245630Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            80.934822,
+            42.988964
+          ],
+          [
+            81.183523,
+            42.988964
+          ],
+          [
+            81.183523,
+            44.016875
+          ],
+          [
+            80.934822,
+            44.016875
+          ],
+          [
+            80.934822,
+            42.988964
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B020001102453810",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102453810",
+    "name": "B020001102453810",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102453810/assets/collections/dg-archive/assets/browse/B020001102453810.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B020001102453910": {
+    "cloud_cover": 0.0026184747462766364,
+    "datetime": "2026-11-28T08:32:13.945705Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            78.937652,
+            36.984062
+          ],
+          [
+            79.172097,
+            36.984062
+          ],
+          [
+            79.172097,
+            38.026169
+          ],
+          [
+            78.937652,
+            38.026169
+          ],
+          [
+            78.937652,
+            36.984062
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B020001102453910",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102453910",
+    "name": "B020001102453910",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102453910/assets/collections/dg-archive/assets/browse/B020001102453910.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B020001102453A10": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T08:33:18.547016Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            76.757444,
+            33.96465
+          ],
+          [
+            77.013387,
+            33.96465
+          ],
+          [
+            77.013387,
+            34.539256
+          ],
+          [
+            76.757444,
+            34.539256
+          ],
+          [
+            76.757444,
+            33.96465
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B020001102453A10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102453A10",
+    "name": "B020001102453A10",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102453A10/assets/collections/dg-archive/assets/browse/B020001102453A10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B020001102453B10": {
+    "cloud_cover": 7.740057039797493e-05,
+    "datetime": "2026-11-28T08:32:53.395939Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            78.949194,
+            36.992798
+          ],
+          [
+            79.156849,
+            36.992798
+          ],
+          [
+            79.156849,
+            38.016062
+          ],
+          [
+            78.949194,
+            38.016062
+          ],
+          [
+            78.949194,
+            36.992798
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B020001102453B10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102453B10",
+    "name": "B020001102453B10",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102453B10/assets/collections/dg-archive/assets/browse/B020001102453B10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B020001102453C10": {
+    "cloud_cover": 0.005088821277010669,
+    "datetime": "2026-11-28T08:33:31.346926Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            76.622408,
+            34.471648
+          ],
+          [
+            76.870526,
+            34.471648
+          ],
+          [
+            76.870526,
+            35.026698
+          ],
+          [
+            76.622408,
+            35.026698
+          ],
+          [
+            76.622408,
+            34.471648
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B020001102453C10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102453C10",
+    "name": "B020001102453C10",
+    "sensor": "WV01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv01/items/B020001102453C10/assets/collections/dg-archive/assets/browse/B020001102453C10.browse.tif",
+    "type": "optical"
+  },
   "MGP:B0300011018EB910": {
     "cloud_cover": 21.782670387738694,
     "datetime": "2026-11-01T03:10:11.014914Z",
@@ -100923,6 +102809,1662 @@
     "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D0D810/assets/collections/dg-archive/assets/browse/B030001101D0D810.browse.tif",
     "type": "optical"
   },
+  "MGP:B030001101D2CB10": {
+    "cloud_cover": 0.8379118038369536,
+    "datetime": "2026-11-28T03:12:31.805035Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            115.050706,
+            50.972469
+          ],
+          [
+            115.311676,
+            50.972469
+          ],
+          [
+            115.311676,
+            51.105897
+          ],
+          [
+            115.050706,
+            51.105897
+          ],
+          [
+            115.050706,
+            50.972469
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2CB10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2CB10",
+    "name": "B030001101D2CB10",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2CB10/assets/collections/dg-archive/assets/browse/B030001101D2CB10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D2CC10": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T03:12:57.904227Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            117.339068,
+            49.484708
+          ],
+          [
+            117.567265,
+            49.484708
+          ],
+          [
+            117.567265,
+            49.610179
+          ],
+          [
+            117.339068,
+            49.610179
+          ],
+          [
+            117.339068,
+            49.484708
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2CC10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2CC10",
+    "name": "B030001101D2CC10",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2CC10/assets/collections/dg-archive/assets/browse/B030001101D2CC10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D2CD10": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T03:20:58.804311Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            111.897902,
+            21.157823
+          ],
+          [
+            112.086017,
+            21.157823
+          ],
+          [
+            112.086017,
+            21.497794
+          ],
+          [
+            111.897902,
+            21.497794
+          ],
+          [
+            111.897902,
+            21.157823
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2CD10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2CD10",
+    "name": "B030001101D2CD10",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2CD10/assets/collections/dg-archive/assets/browse/B030001101D2CD10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D2CE10": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T03:13:19.005816Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            115.226731,
+            43.973982
+          ],
+          [
+            115.466432,
+            43.973982
+          ],
+          [
+            115.466432,
+            44.531556
+          ],
+          [
+            115.226731,
+            44.531556
+          ],
+          [
+            115.226731,
+            43.973982
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2CE10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2CE10",
+    "name": "B030001101D2CE10",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2CE10/assets/collections/dg-archive/assets/browse/B030001101D2CE10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D2CF10": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T03:21:09.003511Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            112.067538,
+            21.14671
+          ],
+          [
+            112.263472,
+            21.14671
+          ],
+          [
+            112.263472,
+            21.504648
+          ],
+          [
+            112.067538,
+            21.504648
+          ],
+          [
+            112.067538,
+            21.14671
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2CF10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2CF10",
+    "name": "B030001101D2CF10",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2CF10/assets/collections/dg-archive/assets/browse/B030001101D2CF10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D2D010": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T03:13:59.855391Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            115.91371,
+            39.705174
+          ],
+          [
+            116.164366,
+            39.705174
+          ],
+          [
+            116.164366,
+            39.925558
+          ],
+          [
+            115.91371,
+            39.925558
+          ],
+          [
+            115.91371,
+            39.705174
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2D010",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2D010",
+    "name": "B030001101D2D010",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2D010/assets/collections/dg-archive/assets/browse/B030001101D2D010.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D2D110": {
+    "cloud_cover": 37.753944798706016,
+    "datetime": "2026-11-28T03:13:39.856203Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            117.349278,
+            42.482954
+          ],
+          [
+            117.580021,
+            42.482954
+          ],
+          [
+            117.580021,
+            43.013961
+          ],
+          [
+            117.349278,
+            43.013961
+          ],
+          [
+            117.349278,
+            42.482954
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2D110",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2D110",
+    "name": "B030001101D2D110",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2D110/assets/collections/dg-archive/assets/browse/B030001101D2D110.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D2D210": {
+    "cloud_cover": 0.0022147204457336946,
+    "datetime": "2026-11-28T03:14:15.205785Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            115.370571,
+            39.091659
+          ],
+          [
+            115.614177,
+            39.091659
+          ],
+          [
+            115.614177,
+            39.306832
+          ],
+          [
+            115.370571,
+            39.306832
+          ],
+          [
+            115.370571,
+            39.091659
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2D210",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2D210",
+    "name": "B030001101D2D210",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2D210/assets/collections/dg-archive/assets/browse/B030001101D2D210.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D2D310": {
+    "cloud_cover": 0.01283952898259145,
+    "datetime": "2026-11-28T03:14:35.155374Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            117.48784,
+            39.46544
+          ],
+          [
+            117.712747,
+            39.46544
+          ],
+          [
+            117.712747,
+            40.537138
+          ],
+          [
+            117.48784,
+            40.537138
+          ],
+          [
+            117.48784,
+            39.46544
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2D310",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2D310",
+    "name": "B030001101D2D310",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2D310/assets/collections/dg-archive/assets/browse/B030001101D2D310.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D2D410": {
+    "cloud_cover": 0.0001253675718440418,
+    "datetime": "2026-11-28T03:15:38.704935Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            114.540597,
+            36.490437
+          ],
+          [
+            114.732846,
+            36.490437
+          ],
+          [
+            114.732846,
+            38.013819
+          ],
+          [
+            114.540597,
+            38.013819
+          ],
+          [
+            114.540597,
+            36.490437
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2D410",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2D410",
+    "name": "B030001101D2D410",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2D410/assets/collections/dg-archive/assets/browse/B030001101D2D410.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D2D510": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T03:14:51.804966Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            117.68012,
+            39.461339
+          ],
+          [
+            117.904264,
+            39.461339
+          ],
+          [
+            117.904264,
+            40.522197
+          ],
+          [
+            117.68012,
+            40.522197
+          ],
+          [
+            117.68012,
+            39.461339
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2D510",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2D510",
+    "name": "B030001101D2D510",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2D510/assets/collections/dg-archive/assets/browse/B030001101D2D510.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D2D610": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T03:16:21.604897Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            116.039983,
+            39.747023
+          ],
+          [
+            116.272625,
+            39.747023
+          ],
+          [
+            116.272625,
+            39.924304
+          ],
+          [
+            116.039983,
+            39.924304
+          ],
+          [
+            116.039983,
+            39.747023
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2D610",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2D610",
+    "name": "B030001101D2D610",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2D610/assets/collections/dg-archive/assets/browse/B030001101D2D610.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D2D710": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T03:17:56.204822Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            118.69003,
+            32.325808
+          ],
+          [
+            119.023572,
+            32.325808
+          ],
+          [
+            119.023572,
+            32.512535
+          ],
+          [
+            118.69003,
+            32.512535
+          ],
+          [
+            118.69003,
+            32.325808
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2D710",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2D710",
+    "name": "B030001101D2D710",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2D710/assets/collections/dg-archive/assets/browse/B030001101D2D710.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D2D810": {
+    "cloud_cover": 15.442779135828063,
+    "datetime": "2026-11-28T03:18:04.604023Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            118.483363,
+            31.813037
+          ],
+          [
+            118.813588,
+            31.813037
+          ],
+          [
+            118.813588,
+            31.998951
+          ],
+          [
+            118.483363,
+            31.998951
+          ],
+          [
+            118.483363,
+            31.813037
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2D810",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2D810",
+    "name": "B030001101D2D810",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2D810/assets/collections/dg-archive/assets/browse/B030001101D2D810.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D2D910": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T03:16:38.056089Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            114.537428,
+            36.479611
+          ],
+          [
+            114.737671,
+            36.479611
+          ],
+          [
+            114.737671,
+            38.02103
+          ],
+          [
+            114.537428,
+            38.02103
+          ],
+          [
+            114.537428,
+            36.479611
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2D910",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2D910",
+    "name": "B030001101D2D910",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2D910/assets/collections/dg-archive/assets/browse/B030001101D2D910.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D2DA10": {
+    "cloud_cover": 0.0036711285399117577,
+    "datetime": "2026-11-28T03:17:12.155261Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            113.736111,
+            30.480156
+          ],
+          [
+            113.92504,
+            30.480156
+          ],
+          [
+            113.92504,
+            32.021929
+          ],
+          [
+            113.736111,
+            32.021929
+          ],
+          [
+            113.736111,
+            30.480156
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2DA10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2DA10",
+    "name": "B030001101D2DA10",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2DA10/assets/collections/dg-archive/assets/browse/B030001101D2DA10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D2DB10": {
+    "cloud_cover": 0.002177936084260681,
+    "datetime": "2026-11-28T03:19:00.153982Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            113.044744,
+            27.488426
+          ],
+          [
+            113.227099,
+            27.488426
+          ],
+          [
+            113.227099,
+            28.015111
+          ],
+          [
+            113.044744,
+            28.015111
+          ],
+          [
+            113.044744,
+            27.488426
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2DB10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2DB10",
+    "name": "B030001101D2DB10",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2DB10/assets/collections/dg-archive/assets/browse/B030001101D2DB10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D2DC10": {
+    "cloud_cover": 0.0007247257585963346,
+    "datetime": "2026-11-28T03:15:09.204956Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            117.868048,
+            39.476252
+          ],
+          [
+            118.092276,
+            39.476252
+          ],
+          [
+            118.092276,
+            40.522975
+          ],
+          [
+            117.868048,
+            40.522975
+          ],
+          [
+            117.868048,
+            39.476252
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2DC10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2DC10",
+    "name": "B030001101D2DC10",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2DC10/assets/collections/dg-archive/assets/browse/B030001101D2DC10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D2DD10": {
+    "cloud_cover": 0.003363857410602979,
+    "datetime": "2026-11-28T03:19:32.203168Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            112.106793,
+            30.279911
+          ],
+          [
+            112.330425,
+            30.279911
+          ],
+          [
+            112.330425,
+            30.508214
+          ],
+          [
+            112.106793,
+            30.508214
+          ],
+          [
+            112.106793,
+            30.279911
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2DD10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2DD10",
+    "name": "B030001101D2DD10",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2DD10/assets/collections/dg-archive/assets/browse/B030001101D2DD10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D2DE10": {
+    "cloud_cover": 0.0052595955284815725,
+    "datetime": "2026-11-28T03:19:45.203964Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            112.287456,
+            30.061293
+          ],
+          [
+            112.526089,
+            30.061293
+          ],
+          [
+            112.526089,
+            30.323756
+          ],
+          [
+            112.287456,
+            30.323756
+          ],
+          [
+            112.287456,
+            30.061293
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2DE10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2DE10",
+    "name": "B030001101D2DE10",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2DE10/assets/collections/dg-archive/assets/browse/B030001101D2DE10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D2DF10": {
+    "cloud_cover": 14.116006786124386,
+    "datetime": "2026-11-28T03:20:05.603552Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            109.577679,
+            26.525171
+          ],
+          [
+            109.757935,
+            26.525171
+          ],
+          [
+            109.757935,
+            26.678313
+          ],
+          [
+            109.577679,
+            26.678313
+          ],
+          [
+            109.577679,
+            26.525171
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2DF10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2DF10",
+    "name": "B030001101D2DF10",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2DF10/assets/collections/dg-archive/assets/browse/B030001101D2DF10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D2E010": {
+    "cloud_cover": 0.0016372057096499632,
+    "datetime": "2026-11-28T03:19:12.803578Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            112.876792,
+            27.484787
+          ],
+          [
+            113.064695,
+            27.484787
+          ],
+          [
+            113.064695,
+            28.024251
+          ],
+          [
+            112.876792,
+            28.024251
+          ],
+          [
+            112.876792,
+            27.484787
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2E010",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2E010",
+    "name": "B030001101D2E010",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2E010/assets/collections/dg-archive/assets/browse/B030001101D2E010.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D2E110": {
+    "cloud_cover": 0.0019438244387396492,
+    "datetime": "2026-11-28T03:18:26.255209Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            113.729745,
+            30.470732
+          ],
+          [
+            113.932777,
+            30.470732
+          ],
+          [
+            113.932777,
+            32.033395
+          ],
+          [
+            113.729745,
+            32.033395
+          ],
+          [
+            113.729745,
+            30.470732
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2E110",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2E110",
+    "name": "B030001101D2E110",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2E110/assets/collections/dg-archive/assets/browse/B030001101D2E110.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D2E210": {
+    "cloud_cover": 73.57279387999289,
+    "datetime": "2026-11-28T03:22:15.353860Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            104.886636,
+            14.141449
+          ],
+          [
+            105.078003,
+            14.141449
+          ],
+          [
+            105.078003,
+            14.623101
+          ],
+          [
+            104.886636,
+            14.623101
+          ],
+          [
+            104.886636,
+            14.141449
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2E210",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2E210",
+    "name": "B030001101D2E210",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2E210/assets/collections/dg-archive/assets/browse/B030001101D2E210.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D2E410": {
+    "cloud_cover": 94.05477062265187,
+    "datetime": "2026-11-28T03:22:26.803457Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            104.713248,
+            14.143805
+          ],
+          [
+            104.90329,
+            14.143805
+          ],
+          [
+            104.90329,
+            14.608574
+          ],
+          [
+            104.713248,
+            14.608574
+          ],
+          [
+            104.713248,
+            14.143805
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2E410",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2E410",
+    "name": "B030001101D2E410",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2E410/assets/collections/dg-archive/assets/browse/B030001101D2E410.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D2E610": {
+    "cloud_cover": 0.012307486881669308,
+    "datetime": "2026-11-28T03:20:23.904741Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            109.759642,
+            20.490683
+          ],
+          [
+            109.918791,
+            20.490683
+          ],
+          [
+            109.918791,
+            22.012555
+          ],
+          [
+            109.759642,
+            22.012555
+          ],
+          [
+            109.759642,
+            20.490683
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2E610",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2E610",
+    "name": "B030001101D2E610",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2E610/assets/collections/dg-archive/assets/browse/B030001101D2E610.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D2E710": {
+    "cloud_cover": 94.83104961212437,
+    "datetime": "2026-11-28T03:22:38.205057Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            104.544202,
+            14.157411
+          ],
+          [
+            104.731983,
+            14.157411
+          ],
+          [
+            104.731983,
+            14.605808
+          ],
+          [
+            104.544202,
+            14.605808
+          ],
+          [
+            104.544202,
+            14.157411
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2E710",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2E710",
+    "name": "B030001101D2E710",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2E710/assets/collections/dg-archive/assets/browse/B030001101D2E710.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D2E810": {
+    "cloud_cover": 87.11730403971966,
+    "datetime": "2026-11-28T03:22:49.603455Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            104.371494,
+            14.157112
+          ],
+          [
+            104.561894,
+            14.157112
+          ],
+          [
+            104.561894,
+            14.614958
+          ],
+          [
+            104.371494,
+            14.614958
+          ],
+          [
+            104.371494,
+            14.157112
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2E810",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2E810",
+    "name": "B030001101D2E810",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2E810/assets/collections/dg-archive/assets/browse/B030001101D2E810.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D2EB10": {
+    "cloud_cover": 79.66837046586002,
+    "datetime": "2026-11-28T03:23:00.804253Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            104.197604,
+            14.145982
+          ],
+          [
+            104.391156,
+            14.145982
+          ],
+          [
+            104.391156,
+            14.621314
+          ],
+          [
+            104.197604,
+            14.621314
+          ],
+          [
+            104.197604,
+            14.145982
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2EB10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2EB10",
+    "name": "B030001101D2EB10",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2EB10/assets/collections/dg-archive/assets/browse/B030001101D2EB10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D2ED10": {
+    "cloud_cover": 0.001444742221869063,
+    "datetime": "2026-11-28T03:21:34.555897Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            109.747712,
+            20.470605
+          ],
+          [
+            109.932734,
+            20.470605
+          ],
+          [
+            109.932734,
+            22.029924
+          ],
+          [
+            109.747712,
+            22.029924
+          ],
+          [
+            109.747712,
+            20.470605
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D2ED10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2ED10",
+    "name": "B030001101D2ED10",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D2ED10/assets/collections/dg-archive/assets/browse/B030001101D2ED10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D30310": {
+    "cloud_cover": 0.00037707106281249764,
+    "datetime": "2026-11-28T03:12:44.205032Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            116.279486,
+            50.487131
+          ],
+          [
+            116.520732,
+            50.487131
+          ],
+          [
+            116.520732,
+            50.617159
+          ],
+          [
+            116.279486,
+            50.617159
+          ],
+          [
+            116.279486,
+            50.487131
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D30310",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D30310",
+    "name": "B030001101D30310",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D30310/assets/collections/dg-archive/assets/browse/B030001101D30310.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D30F10": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T03:12:03.455444Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            118.06164,
+            50.068027
+          ],
+          [
+            118.304696,
+            50.068027
+          ],
+          [
+            118.304696,
+            50.207903
+          ],
+          [
+            118.06164,
+            50.207903
+          ],
+          [
+            118.06164,
+            50.068027
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D30F10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D30F10",
+    "name": "B030001101D30F10",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D30F10/assets/collections/dg-archive/assets/browse/B030001101D30F10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D31A10": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T03:11:19.805086Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            115.386943,
+            51.020719
+          ],
+          [
+            115.705007,
+            51.020719
+          ],
+          [
+            115.705007,
+            51.237185
+          ],
+          [
+            115.386943,
+            51.237185
+          ],
+          [
+            115.386943,
+            51.020719
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D31A10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D31A10",
+    "name": "B030001101D31A10",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D31A10/assets/collections/dg-archive/assets/browse/B030001101D31A10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D31B10": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T03:12:22.804234Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            115.265849,
+            50.992491
+          ],
+          [
+            115.524935,
+            50.992491
+          ],
+          [
+            115.524935,
+            51.121683
+          ],
+          [
+            115.265849,
+            51.121683
+          ],
+          [
+            115.265849,
+            50.992491
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D31B10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D31B10",
+    "name": "B030001101D31B10",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D31B10/assets/collections/dg-archive/assets/browse/B030001101D31B10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D32A10": {
+    "cloud_cover": 0.00812430433066661,
+    "datetime": "2026-11-28T04:56:46.855620Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            91.479309,
+            41.238684
+          ],
+          [
+            91.766767,
+            41.238684
+          ],
+          [
+            91.766767,
+            41.514975
+          ],
+          [
+            91.479309,
+            41.514975
+          ],
+          [
+            91.479309,
+            41.238684
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D32A10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D32A10",
+    "name": "B030001101D32A10",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D32A10/assets/collections/dg-archive/assets/browse/B030001101D32A10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B030001101D32E10": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T04:59:13.404307Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            89.411208,
+            28.794235
+          ],
+          [
+            89.630807,
+            28.794235
+          ],
+          [
+            89.630807,
+            28.952084
+          ],
+          [
+            89.411208,
+            28.952084
+          ],
+          [
+            89.411208,
+            28.794235
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B030001101D32E10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D32E10",
+    "name": "B030001101D32E10",
+    "sensor": "WV02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv02/items/B030001101D32E10/assets/collections/dg-archive/assets/browse/B030001101D32E10.browse.tif",
+    "type": "optical"
+  },
   "MGP:B0400011010AA810": {
     "cloud_cover": 0.0,
     "datetime": "2026-11-01T04:03:55.396718Z",
@@ -129167,6 +132709,1110 @@
     "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013AC010/assets/collections/dg-archive/assets/browse/B0400011013AC010.browse.tif",
     "type": "optical"
   },
+  "MGP:B0400011013C0E10": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T02:53:23.870260Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            124.363937,
+            39.977838
+          ],
+          [
+            124.642711,
+            39.977838
+          ],
+          [
+            124.642711,
+            40.229877
+          ],
+          [
+            124.363937,
+            40.229877
+          ],
+          [
+            124.363937,
+            39.977838
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B0400011013C0E10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C0E10",
+    "name": "B0400011013C0E10",
+    "sensor": "WV03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C0E10/assets/collections/dg-archive/assets/browse/B0400011013C0E10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B0400011013C1210": {
+    "cloud_cover": 0.8436840129324752,
+    "datetime": "2026-11-28T02:51:03.969886Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            125.141659,
+            39.712358
+          ],
+          [
+            125.374043,
+            39.712358
+          ],
+          [
+            125.374043,
+            39.968894
+          ],
+          [
+            125.141659,
+            39.968894
+          ],
+          [
+            125.141659,
+            39.712358
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B0400011013C1210",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C1210",
+    "name": "B0400011013C1210",
+    "sensor": "WV03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C1210/assets/collections/dg-archive/assets/browse/B0400011013C1210.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B0400011013C1310": {
+    "cloud_cover": 99.7801404264373,
+    "datetime": "2026-11-28T02:59:04.519626Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            112.656774,
+            16.582046
+          ],
+          [
+            112.804955,
+            16.582046
+          ],
+          [
+            112.804955,
+            16.716849
+          ],
+          [
+            112.656774,
+            16.716849
+          ],
+          [
+            112.656774,
+            16.582046
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B0400011013C1310",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C1310",
+    "name": "B0400011013C1310",
+    "sensor": "WV03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C1310/assets/collections/dg-archive/assets/browse/B0400011013C1310.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B0400011013C1410": {
+    "cloud_cover": 51.27530871978341,
+    "datetime": "2026-11-28T02:59:40.370315Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            114.268389,
+            11.360369
+          ],
+          [
+            114.393578,
+            11.360369
+          ],
+          [
+            114.393578,
+            11.472364
+          ],
+          [
+            114.268389,
+            11.472364
+          ],
+          [
+            114.268389,
+            11.360369
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B0400011013C1410",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C1410",
+    "name": "B0400011013C1410",
+    "sensor": "WV03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C1410/assets/collections/dg-archive/assets/browse/B0400011013C1410.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B0400011013C1510": {
+    "cloud_cover": 36.48045439917078,
+    "datetime": "2026-11-28T02:51:39.069771Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            124.497814,
+            40.615494
+          ],
+          [
+            124.687633,
+            40.615494
+          ],
+          [
+            124.687633,
+            40.755737
+          ],
+          [
+            124.497814,
+            40.755737
+          ],
+          [
+            124.497814,
+            40.615494
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B0400011013C1510",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C1510",
+    "name": "B0400011013C1510",
+    "sensor": "WV03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C1510/assets/collections/dg-archive/assets/browse/B0400011013C1510.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B0400011013C1610": {
+    "cloud_cover": 3.053712798971461,
+    "datetime": "2026-11-28T02:50:00.820095Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            120.462203,
+            48.482251
+          ],
+          [
+            120.678675,
+            48.482251
+          ],
+          [
+            120.678675,
+            49.031867
+          ],
+          [
+            120.462203,
+            49.031867
+          ],
+          [
+            120.462203,
+            48.482251
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B0400011013C1610",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C1610",
+    "name": "B0400011013C1610",
+    "sensor": "WV03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C1610/assets/collections/dg-archive/assets/browse/B0400011013C1610.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B0400011013C1810": {
+    "cloud_cover": 8.467929753155683,
+    "datetime": "2026-11-28T03:00:27.370173Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            114.539304,
+            9.891862
+          ],
+          [
+            114.661347,
+            9.891862
+          ],
+          [
+            114.661347,
+            10.023273
+          ],
+          [
+            114.539304,
+            10.023273
+          ],
+          [
+            114.539304,
+            9.891862
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B0400011013C1810",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C1810",
+    "name": "B0400011013C1810",
+    "sensor": "WV03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C1810/assets/collections/dg-archive/assets/browse/B0400011013C1810.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B0400011013C1910": {
+    "cloud_cover": 13.788176496906294,
+    "datetime": "2026-11-28T03:00:45.420523Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            114.533334,
+            10.721734
+          ],
+          [
+            114.665424,
+            10.721734
+          ],
+          [
+            114.665424,
+            10.868475
+          ],
+          [
+            114.533334,
+            10.868475
+          ],
+          [
+            114.533334,
+            10.721734
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B0400011013C1910",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C1910",
+    "name": "B0400011013C1910",
+    "sensor": "WV03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C1910/assets/collections/dg-archive/assets/browse/B0400011013C1910.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B0400011013C1A10": {
+    "cloud_cover": 47.316768883210884,
+    "datetime": "2026-11-28T03:00:57.670095Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            114.469277,
+            10.627996
+          ],
+          [
+            114.606784,
+            10.627996
+          ],
+          [
+            114.606784,
+            10.786375
+          ],
+          [
+            114.469277,
+            10.786375
+          ],
+          [
+            114.469277,
+            10.627996
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B0400011013C1A10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C1A10",
+    "name": "B0400011013C1A10",
+    "sensor": "WV03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C1A10/assets/collections/dg-archive/assets/browse/B0400011013C1A10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B0400011013C1B10": {
+    "cloud_cover": 1.9229172671702033,
+    "datetime": "2026-11-28T03:01:20.670030Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            114.187147,
+            9.672769
+          ],
+          [
+            114.32912,
+            9.672769
+          ],
+          [
+            114.32912,
+            9.830419
+          ],
+          [
+            114.187147,
+            9.830419
+          ],
+          [
+            114.187147,
+            9.672769
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B0400011013C1B10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C1B10",
+    "name": "B0400011013C1B10",
+    "sensor": "WV03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C1B10/assets/collections/dg-archive/assets/browse/B0400011013C1B10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B0400011013C1E10": {
+    "cloud_cover": 0.32833854684522,
+    "datetime": "2026-11-28T02:53:06.219910Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            125.63174,
+            38.872308
+          ],
+          [
+            125.912745,
+            38.872308
+          ],
+          [
+            125.912745,
+            39.251623
+          ],
+          [
+            125.63174,
+            39.251623
+          ],
+          [
+            125.63174,
+            38.872308
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B0400011013C1E10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C1E10",
+    "name": "B0400011013C1E10",
+    "sensor": "WV03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C1E10/assets/collections/dg-archive/assets/browse/B0400011013C1E10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B0400011013C1F10": {
+    "cloud_cover": 59.32979629985981,
+    "datetime": "2026-11-28T02:53:48.570187Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            124.537318,
+            37.817189
+          ],
+          [
+            124.823139,
+            37.817189
+          ],
+          [
+            124.823139,
+            38.070012
+          ],
+          [
+            124.537318,
+            38.070012
+          ],
+          [
+            124.537318,
+            37.817189
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B0400011013C1F10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C1F10",
+    "name": "B0400011013C1F10",
+    "sensor": "WV03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C1F10/assets/collections/dg-archive/assets/browse/B0400011013C1F10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B0400011013C2110": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T02:54:16.619702Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            119.916311,
+            35.636597
+          ],
+          [
+            120.083901,
+            35.636597
+          ],
+          [
+            120.083901,
+            35.78097
+          ],
+          [
+            119.916311,
+            35.78097
+          ],
+          [
+            119.916311,
+            35.636597
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B0400011013C2110",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C2110",
+    "name": "B0400011013C2110",
+    "sensor": "WV03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C2110/assets/collections/dg-archive/assets/browse/B0400011013C2110.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B0400011013C2510": {
+    "cloud_cover": 7.223175678687648,
+    "datetime": "2026-11-28T03:00:01.070253Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            114.290918,
+            10.665985
+          ],
+          [
+            114.412695,
+            10.665985
+          ],
+          [
+            114.412695,
+            10.803798
+          ],
+          [
+            114.290918,
+            10.803798
+          ],
+          [
+            114.290918,
+            10.665985
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B0400011013C2510",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C2510",
+    "name": "B0400011013C2510",
+    "sensor": "WV03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C2510/assets/collections/dg-archive/assets/browse/B0400011013C2510.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B0400011013C2810": {
+    "cloud_cover": 19.847702765852233,
+    "datetime": "2026-11-28T02:55:00.619564Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            121.605145,
+            31.247937
+          ],
+          [
+            121.790083,
+            31.247937
+          ],
+          [
+            121.790083,
+            31.382338
+          ],
+          [
+            121.605145,
+            31.382338
+          ],
+          [
+            121.605145,
+            31.247937
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B0400011013C2810",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C2810",
+    "name": "B0400011013C2810",
+    "sensor": "WV03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C2810/assets/collections/dg-archive/assets/browse/B0400011013C2810.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B0400011013C2910": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T02:55:56.420187Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            115.823636,
+            28.793103
+          ],
+          [
+            115.979847,
+            28.793103
+          ],
+          [
+            115.979847,
+            28.933065
+          ],
+          [
+            115.823636,
+            28.933065
+          ],
+          [
+            115.823636,
+            28.793103
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B0400011013C2910",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C2910",
+    "name": "B0400011013C2910",
+    "sensor": "WV03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C2910/assets/collections/dg-archive/assets/browse/B0400011013C2910.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B0400011013C2A10": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T02:56:40.820048Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            113.249138,
+            23.03347
+          ],
+          [
+            113.431225,
+            23.03347
+          ],
+          [
+            113.431225,
+            23.1711
+          ],
+          [
+            113.249138,
+            23.1711
+          ],
+          [
+            113.249138,
+            23.03347
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B0400011013C2A10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C2A10",
+    "name": "B0400011013C2A10",
+    "sensor": "WV03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C2A10/assets/collections/dg-archive/assets/browse/B0400011013C2A10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B0400011013C2C10": {
+    "cloud_cover": 4.952249628085188,
+    "datetime": "2026-11-28T02:56:55.570407Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            114.188172,
+            22.150106
+          ],
+          [
+            114.341021,
+            22.150106
+          ],
+          [
+            114.341021,
+            22.478176
+          ],
+          [
+            114.188172,
+            22.478176
+          ],
+          [
+            114.188172,
+            22.150106
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B0400011013C2C10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C2C10",
+    "name": "B0400011013C2C10",
+    "sensor": "WV03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C2C10/assets/collections/dg-archive/assets/browse/B0400011013C2C10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B0400011013C2D10": {
+    "cloud_cover": 6.480227197110129,
+    "datetime": "2026-11-28T02:57:24.069531Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            114.114129,
+            22.403322
+          ],
+          [
+            114.263074,
+            22.403322
+          ],
+          [
+            114.263074,
+            22.525936
+          ],
+          [
+            114.114129,
+            22.525936
+          ],
+          [
+            114.114129,
+            22.403322
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B0400011013C2D10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C2D10",
+    "name": "B0400011013C2D10",
+    "sensor": "WV03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C2D10/assets/collections/dg-archive/assets/browse/B0400011013C2D10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B0400011013C2E10": {
+    "cloud_cover": 0.517030235681422,
+    "datetime": "2026-11-28T02:57:07.970378Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            114.05605,
+            22.140363
+          ],
+          [
+            114.207223,
+            22.140363
+          ],
+          [
+            114.207223,
+            22.458611
+          ],
+          [
+            114.05605,
+            22.458611
+          ],
+          [
+            114.05605,
+            22.140363
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B0400011013C2E10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C2E10",
+    "name": "B0400011013C2E10",
+    "sensor": "WV03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C2E10/assets/collections/dg-archive/assets/browse/B0400011013C2E10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B0400011013C2F10": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T02:57:42.570279Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            113.246356,
+            23.202598
+          ],
+          [
+            113.42732,
+            23.202598
+          ],
+          [
+            113.42732,
+            23.38852
+          ],
+          [
+            113.246356,
+            23.38852
+          ],
+          [
+            113.246356,
+            23.202598
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B0400011013C2F10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C2F10",
+    "name": "B0400011013C2F10",
+    "sensor": "WV03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C2F10/assets/collections/dg-archive/assets/browse/B0400011013C2F10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B0400011013C3010": {
+    "cloud_cover": 0.004233079891242409,
+    "datetime": "2026-11-28T02:57:57.270239Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            113.196244,
+            23.089419
+          ],
+          [
+            113.386157,
+            23.089419
+          ],
+          [
+            113.386157,
+            23.306369
+          ],
+          [
+            113.196244,
+            23.306369
+          ],
+          [
+            113.196244,
+            23.089419
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B0400011013C3010",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C3010",
+    "name": "B0400011013C3010",
+    "sensor": "WV03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C3010/assets/collections/dg-archive/assets/browse/B0400011013C3010.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B0400011013C4B10": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T04:31:34.519960Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            92.01257,
+            28.751408
+          ],
+          [
+            92.189353,
+            28.751408
+          ],
+          [
+            92.189353,
+            28.925774
+          ],
+          [
+            92.01257,
+            28.925774
+          ],
+          [
+            92.01257,
+            28.751408
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B0400011013C4B10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C4B10",
+    "name": "B0400011013C4B10",
+    "sensor": "WV03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C4B10/assets/collections/dg-archive/assets/browse/B0400011013C4B10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B0400011013C5510": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T06:06:22.870558Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            76.058583,
+            40.4747
+          ],
+          [
+            76.266177,
+            40.4747
+          ],
+          [
+            76.266177,
+            41.023556
+          ],
+          [
+            76.058583,
+            41.023556
+          ],
+          [
+            76.058583,
+            40.4747
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B0400011013C5510",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C5510",
+    "name": "B0400011013C5510",
+    "sensor": "WV03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/wv03-vnir/items/B0400011013C5510/assets/collections/dg-archive/assets/browse/B0400011013C5510.browse.tif",
+    "type": "optical"
+  },
   "MGP:B04A0011010ADC10": {
     "cloud_cover": 0.06618002383614563,
     "datetime": "2026-11-01T05:40:12.729762Z",
@@ -142827,6 +147473,282 @@
     "sensor": "GE01",
     "source": "MGP",
     "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/ge01/items/B050001100D14B10/assets/collections/dg-archive/assets/browse/B050001100D14B10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B050001100D1F510": {
+    "cloud_cover": 0.0805677904518755,
+    "datetime": "2026-11-28T03:13:53.285792Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            114.137534,
+            30.364875
+          ],
+          [
+            114.322888,
+            30.364875
+          ],
+          [
+            114.322888,
+            30.781429
+          ],
+          [
+            114.137534,
+            30.781429
+          ],
+          [
+            114.137534,
+            30.364875
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B050001100D1F510",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/ge01/items/B050001100D1F510",
+    "name": "B050001100D1F510",
+    "sensor": "GE01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/ge01/items/B050001100D1F510/assets/collections/dg-archive/assets/browse/B050001100D1F510.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B050001100D1F710": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T03:11:19.085058Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            115.350519,
+            38.843112
+          ],
+          [
+            115.574258,
+            38.843112
+          ],
+          [
+            115.574258,
+            39.902752
+          ],
+          [
+            115.350519,
+            39.902752
+          ],
+          [
+            115.350519,
+            38.843112
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B050001100D1F710",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/ge01/items/B050001100D1F710",
+    "name": "B050001100D1F710",
+    "sensor": "GE01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/ge01/items/B050001100D1F710/assets/collections/dg-archive/assets/browse/B050001100D1F710.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B050001100D1F810": {
+    "cloud_cover": 0.0020794626060002892,
+    "datetime": "2026-11-28T03:12:11.285574Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            115.52945,
+            38.871517
+          ],
+          [
+            115.716771,
+            38.871517
+          ],
+          [
+            115.716771,
+            39.897246
+          ],
+          [
+            115.52945,
+            39.897246
+          ],
+          [
+            115.52945,
+            38.871517
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B050001100D1F810",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/ge01/items/B050001100D1F810",
+    "name": "B050001100D1F810",
+    "sensor": "GE01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/ge01/items/B050001100D1F810/assets/collections/dg-archive/assets/browse/B050001100D1F810.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B050001100D1FF10": {
+    "cloud_cover": 93.4368237456156,
+    "datetime": "2026-11-28T03:19:03.684949Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            109.099975,
+            18.24956
+          ],
+          [
+            109.269349,
+            18.24956
+          ],
+          [
+            109.269349,
+            18.349537
+          ],
+          [
+            109.099975,
+            18.349537
+          ],
+          [
+            109.099975,
+            18.24956
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B050001100D1FF10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/ge01/items/B050001100D1FF10",
+    "name": "B050001100D1FF10",
+    "sensor": "GE01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/ge01/items/B050001100D1FF10/assets/collections/dg-archive/assets/browse/B050001100D1FF10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B050001100D20210": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T04:49:30.085077Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            87.040336,
+            42.100372
+          ],
+          [
+            87.319382,
+            42.100372
+          ],
+          [
+            87.319382,
+            42.26335
+          ],
+          [
+            87.040336,
+            42.26335
+          ],
+          [
+            87.040336,
+            42.100372
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B050001100D20210",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/ge01/items/B050001100D20210",
+    "name": "B050001100D20210",
+    "sensor": "GE01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/ge01/items/B050001100D20210/assets/collections/dg-archive/assets/browse/B050001100D20210.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B050001100D20810": {
+    "cloud_cover": 0.010764595782700488,
+    "datetime": "2026-11-28T04:50:42.085476Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            89.736464,
+            35.367884
+          ],
+          [
+            89.94538,
+            35.367884
+          ],
+          [
+            89.94538,
+            36.421774
+          ],
+          [
+            89.736464,
+            36.421774
+          ],
+          [
+            89.736464,
+            35.367884
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B050001100D20810",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/ge01/items/B050001100D20810",
+    "name": "B050001100D20810",
+    "sensor": "GE01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/ge01/items/B050001100D20810/assets/collections/dg-archive/assets/browse/B050001100D20810.browse.tif",
     "type": "optical"
   },
   "MGP:B1100011016E7510": {
@@ -158929,6 +163851,558 @@
     "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg01/items/B110001101877210/assets/collections/dg-archive/assets/browse/B110001101877210.browse.tif",
     "type": "optical"
   },
+  "MGP:B110001101882210": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T03:52:35.624664Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            114.469034,
+            47.975993
+          ],
+          [
+            114.63625,
+            47.975993
+          ],
+          [
+            114.63625,
+            48.139527
+          ],
+          [
+            114.469034,
+            48.139527
+          ],
+          [
+            114.469034,
+            47.975993
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B110001101882210",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg01/items/B110001101882210",
+    "name": "B110001101882210",
+    "sensor": "WORLDVIEW-LEGION-01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg01/items/B110001101882210/assets/collections/dg-archive/assets/browse/B110001101882210.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B110001101882510": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T03:53:12.749664Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            109.016486,
+            45.846978
+          ],
+          [
+            109.153346,
+            45.846978
+          ],
+          [
+            109.153346,
+            46.007523
+          ],
+          [
+            109.016486,
+            46.007523
+          ],
+          [
+            109.016486,
+            45.846978
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B110001101882510",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg01/items/B110001101882510",
+    "name": "B110001101882510",
+    "sensor": "WORLDVIEW-LEGION-01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg01/items/B110001101882510/assets/collections/dg-archive/assets/browse/B110001101882510.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B110001101882E10": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T03:56:28.874575Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            106.994298,
+            33.976446
+          ],
+          [
+            107.108678,
+            33.976446
+          ],
+          [
+            107.108678,
+            35.014972
+          ],
+          [
+            106.994298,
+            35.014972
+          ],
+          [
+            106.994298,
+            33.976446
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B110001101882E10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg01/items/B110001101882E10",
+    "name": "B110001101882E10",
+    "sensor": "WORLDVIEW-LEGION-01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg01/items/B110001101882E10/assets/collections/dg-archive/assets/browse/B110001101882E10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B110001101883410": {
+    "cloud_cover": 11.771624026119856,
+    "datetime": "2026-11-28T03:57:17.999597Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            104.294038,
+            28.973603
+          ],
+          [
+            104.413013,
+            28.973603
+          ],
+          [
+            104.413013,
+            30.018815
+          ],
+          [
+            104.294038,
+            30.018815
+          ],
+          [
+            104.294038,
+            28.973603
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B110001101883410",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg01/items/B110001101883410",
+    "name": "B110001101883410",
+    "sensor": "WORLDVIEW-LEGION-01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg01/items/B110001101883410/assets/collections/dg-archive/assets/browse/B110001101883410.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B110001101883510": {
+    "cloud_cover": 24.26793321432539,
+    "datetime": "2026-11-28T03:59:38.874564Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            102.150573,
+            20.976213
+          ],
+          [
+            102.265704,
+            20.976213
+          ],
+          [
+            102.265704,
+            21.515779
+          ],
+          [
+            102.150573,
+            21.515779
+          ],
+          [
+            102.150573,
+            20.976213
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B110001101883510",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg01/items/B110001101883510",
+    "name": "B110001101883510",
+    "sensor": "WORLDVIEW-LEGION-01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg01/items/B110001101883510/assets/collections/dg-archive/assets/browse/B110001101883510.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B110001101883610": {
+    "cloud_cover": 7.7883921684254025,
+    "datetime": "2026-11-28T04:00:01.999588Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            101.636777,
+            19.729139
+          ],
+          [
+            101.756948,
+            19.729139
+          ],
+          [
+            101.756948,
+            20.016985
+          ],
+          [
+            101.636777,
+            20.016985
+          ],
+          [
+            101.636777,
+            19.729139
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B110001101883610",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg01/items/B110001101883610",
+    "name": "B110001101883610",
+    "sensor": "WORLDVIEW-LEGION-01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg01/items/B110001101883610/assets/collections/dg-archive/assets/browse/B110001101883610.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B110001101883910": {
+    "cloud_cover": 0.014374123338751186,
+    "datetime": "2026-11-28T03:58:48.999584Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            106.395643,
+            23.971149
+          ],
+          [
+            106.509432,
+            23.971149
+          ],
+          [
+            106.509432,
+            24.51661
+          ],
+          [
+            106.395643,
+            24.51661
+          ],
+          [
+            106.395643,
+            23.971149
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B110001101883910",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg01/items/B110001101883910",
+    "name": "B110001101883910",
+    "sensor": "WORLDVIEW-LEGION-01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg01/items/B110001101883910/assets/collections/dg-archive/assets/browse/B110001101883910.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B110001101883A10": {
+    "cloud_cover": 3.0833319234449403,
+    "datetime": "2026-11-28T03:51:13.374482Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            113.564149,
+            51.88086
+          ],
+          [
+            113.716952,
+            51.88086
+          ],
+          [
+            113.716952,
+            51.984436
+          ],
+          [
+            113.564149,
+            51.984436
+          ],
+          [
+            113.564149,
+            51.88086
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B110001101883A10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg01/items/B110001101883A10",
+    "name": "B110001101883A10",
+    "sensor": "WORLDVIEW-LEGION-01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg01/items/B110001101883A10/assets/collections/dg-archive/assets/browse/B110001101883A10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B110001101883B10": {
+    "cloud_cover": 11.486527117118351,
+    "datetime": "2026-11-28T03:58:06.124578Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            105.995311,
+            24.974362
+          ],
+          [
+            106.103012,
+            24.974362
+          ],
+          [
+            106.103012,
+            26.020245
+          ],
+          [
+            105.995311,
+            26.020245
+          ],
+          [
+            105.995311,
+            24.974362
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B110001101883B10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg01/items/B110001101883B10",
+    "name": "B110001101883B10",
+    "sensor": "WORLDVIEW-LEGION-01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg01/items/B110001101883B10/assets/collections/dg-archive/assets/browse/B110001101883B10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B110001101883C10": {
+    "cloud_cover": 63.29951016027312,
+    "datetime": "2026-11-28T03:52:04.749570Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            112.934884,
+            51.488673
+          ],
+          [
+            113.090211,
+            51.488673
+          ],
+          [
+            113.090211,
+            51.592141
+          ],
+          [
+            112.934884,
+            51.592141
+          ],
+          [
+            112.934884,
+            51.488673
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B110001101883C10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg01/items/B110001101883C10",
+    "name": "B110001101883C10",
+    "sensor": "WORLDVIEW-LEGION-01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg01/items/B110001101883C10/assets/collections/dg-archive/assets/browse/B110001101883C10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B110001101883D10": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T03:56:01.124617Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            105.959399,
+            37.782571
+          ],
+          [
+            106.098344,
+            37.782571
+          ],
+          [
+            106.098344,
+            37.919409
+          ],
+          [
+            105.959399,
+            37.919409
+          ],
+          [
+            105.959399,
+            37.782571
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B110001101883D10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg01/items/B110001101883D10",
+    "name": "B110001101883D10",
+    "sensor": "WORLDVIEW-LEGION-01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg01/items/B110001101883D10/assets/collections/dg-archive/assets/browse/B110001101883D10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B110001101884D10": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T05:31:38.499503Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            79.468889,
+            33.747704
+          ],
+          [
+            79.636309,
+            33.747704
+          ],
+          [
+            79.636309,
+            33.885052
+          ],
+          [
+            79.468889,
+            33.885052
+          ],
+          [
+            79.468889,
+            33.747704
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B110001101884D10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg01/items/B110001101884D10",
+    "name": "B110001101884D10",
+    "sensor": "WORLDVIEW-LEGION-01",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg01/items/B110001101884D10/assets/collections/dg-archive/assets/browse/B110001101884D10.browse.tif",
+    "type": "optical"
+  },
   "MGP:B1200011016F4910": {
     "cloud_cover": 0.0,
     "datetime": "2026-11-01T03:31:13.874608Z",
@@ -173971,6 +179445,236 @@
     "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg02/items/B120001101881610/assets/collections/dg-archive/assets/browse/B120001101881610.browse.tif",
     "type": "optical"
   },
+  "MGP:B12000110188EF10": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T03:04:53.999745Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            124.634596,
+            39.552249
+          ],
+          [
+            124.808777,
+            39.552249
+          ],
+          [
+            124.808777,
+            39.751942
+          ],
+          [
+            124.634596,
+            39.751942
+          ],
+          [
+            124.634596,
+            39.552249
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B12000110188EF10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg02/items/B12000110188EF10",
+    "name": "B12000110188EF10",
+    "sensor": "WORLDVIEW-LEGION-02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg02/items/B12000110188EF10/assets/collections/dg-archive/assets/browse/B12000110188EF10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B12000110188F610": {
+    "cloud_cover": 71.0107619817564,
+    "datetime": "2026-11-28T03:05:32.499706Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            123.100091,
+            39.972701
+          ],
+          [
+            123.236519,
+            39.972701
+          ],
+          [
+            123.236519,
+            41.016046
+          ],
+          [
+            123.100091,
+            41.016046
+          ],
+          [
+            123.100091,
+            39.972701
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B12000110188F610",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg02/items/B12000110188F610",
+    "name": "B12000110188F610",
+    "sensor": "WORLDVIEW-LEGION-02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg02/items/B12000110188F610/assets/collections/dg-archive/assets/browse/B12000110188F610.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B12000110188F810": {
+    "cloud_cover": 67.06376191013983,
+    "datetime": "2026-11-28T03:06:18.499690Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            121.535768,
+            36.976297
+          ],
+          [
+            121.656803,
+            36.976297
+          ],
+          [
+            121.656803,
+            38.015033
+          ],
+          [
+            121.535768,
+            38.015033
+          ],
+          [
+            121.535768,
+            36.976297
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B12000110188F810",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg02/items/B12000110188F810",
+    "name": "B12000110188F810",
+    "sensor": "WORLDVIEW-LEGION-02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg02/items/B12000110188F810/assets/collections/dg-archive/assets/browse/B12000110188F810.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B12000110188FC10": {
+    "cloud_cover": 9.804079977442584,
+    "datetime": "2026-11-28T03:13:43.374585Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            115.478135,
+            9.849803
+          ],
+          [
+            115.579746,
+            9.849803
+          ],
+          [
+            115.579746,
+            9.966844
+          ],
+          [
+            115.478135,
+            9.966844
+          ],
+          [
+            115.478135,
+            9.849803
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B12000110188FC10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg02/items/B12000110188FC10",
+    "name": "B12000110188FC10",
+    "sensor": "WORLDVIEW-LEGION-02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg02/items/B12000110188FC10/assets/collections/dg-archive/assets/browse/B12000110188FC10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B120001101890C10": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T04:43:02.250315Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            97.138445,
+            29.078003
+          ],
+          [
+            97.277167,
+            29.078003
+          ],
+          [
+            97.277167,
+            29.23949
+          ],
+          [
+            97.138445,
+            29.23949
+          ],
+          [
+            97.138445,
+            29.078003
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B120001101890C10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg02/items/B120001101890C10",
+    "name": "B120001101890C10",
+    "sensor": "WORLDVIEW-LEGION-02",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg02/items/B120001101890C10/assets/collections/dg-archive/assets/browse/B120001101890C10.browse.tif",
+    "type": "optical"
+  },
   "MGP:B1300011016DC910": {
     "cloud_cover": 99.70145470498014,
     "datetime": "2026-11-01T00:53:52.624852Z",
@@ -178891,6 +184595,466 @@
     "sensor": "WORLDVIEW-LEGION-03",
     "source": "MGP",
     "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg03/items/B130001101802C10/assets/collections/dg-archive/assets/browse/B130001101802C10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B13000110180D010": {
+    "cloud_cover": 24.406679319531264,
+    "datetime": "2026-11-28T04:08:14.124701Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            115.516795,
+            9.843065
+          ],
+          [
+            115.640875,
+            9.843065
+          ],
+          [
+            115.640875,
+            9.972918
+          ],
+          [
+            115.516795,
+            9.972918
+          ],
+          [
+            115.516795,
+            9.843065
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B13000110180D010",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg03/items/B13000110180D010",
+    "name": "B13000110180D010",
+    "sensor": "WORLDVIEW-LEGION-03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg03/items/B13000110180D010/assets/collections/dg-archive/assets/browse/B13000110180D010.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B13000110180D410": {
+    "cloud_cover": 57.06055799040143,
+    "datetime": "2026-11-28T04:10:25.499811Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            120.242967,
+            15.983349
+          ],
+          [
+            120.349043,
+            15.983349
+          ],
+          [
+            120.349043,
+            17.006146
+          ],
+          [
+            120.242967,
+            17.006146
+          ],
+          [
+            120.242967,
+            15.983349
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B13000110180D410",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg03/items/B13000110180D410",
+    "name": "B13000110180D410",
+    "sensor": "WORLDVIEW-LEGION-03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg03/items/B13000110180D410/assets/collections/dg-archive/assets/browse/B13000110180D410.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B13000110180D610": {
+    "cloud_cover": 28.391636352522788,
+    "datetime": "2026-11-28T04:11:08.624902Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            120.773519,
+            16.986154
+          ],
+          [
+            120.871074,
+            16.986154
+          ],
+          [
+            120.871074,
+            18.00845
+          ],
+          [
+            120.773519,
+            18.00845
+          ],
+          [
+            120.773519,
+            16.986154
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B13000110180D610",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg03/items/B13000110180D610",
+    "name": "B13000110180D610",
+    "sensor": "WORLDVIEW-LEGION-03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg03/items/B13000110180D610/assets/collections/dg-archive/assets/browse/B13000110180D610.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B13000110180E810": {
+    "cloud_cover": 19.771829821320864,
+    "datetime": "2026-11-28T05:53:21.249827Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            125.569465,
+            39.610366
+          ],
+          [
+            125.934652,
+            39.610366
+          ],
+          [
+            125.934652,
+            40.008668
+          ],
+          [
+            125.569465,
+            40.008668
+          ],
+          [
+            125.569465,
+            39.610366
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B13000110180E810",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg03/items/B13000110180E810",
+    "name": "B13000110180E810",
+    "sensor": "WORLDVIEW-LEGION-03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg03/items/B13000110180E810/assets/collections/dg-archive/assets/browse/B13000110180E810.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B13000110180EF10": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T05:51:00.874794Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            110.893636,
+            30.98471
+          ],
+          [
+            111.010244,
+            30.98471
+          ],
+          [
+            111.010244,
+            32.013294
+          ],
+          [
+            110.893636,
+            32.013294
+          ],
+          [
+            110.893636,
+            30.98471
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B13000110180EF10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg03/items/B13000110180EF10",
+    "name": "B13000110180EF10",
+    "sensor": "WORLDVIEW-LEGION-03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg03/items/B13000110180EF10/assets/collections/dg-archive/assets/browse/B13000110180EF10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B13000110180F210": {
+    "cloud_cover": 0.7544224057934168,
+    "datetime": "2026-11-28T05:47:47.249791Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            100.993591,
+            21.985396
+          ],
+          [
+            101.095435,
+            21.985396
+          ],
+          [
+            101.095435,
+            23.01108
+          ],
+          [
+            100.993591,
+            23.01108
+          ],
+          [
+            100.993591,
+            21.985396
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B13000110180F210",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg03/items/B13000110180F210",
+    "name": "B13000110180F210",
+    "sensor": "WORLDVIEW-LEGION-03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg03/items/B13000110180F210/assets/collections/dg-archive/assets/browse/B13000110180F210.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B13000110180F310": {
+    "cloud_cover": 0.009404673207732764,
+    "datetime": "2026-11-28T05:49:01.749873Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            106.57687,
+            25.981472
+          ],
+          [
+            106.688699,
+            25.981472
+          ],
+          [
+            106.688699,
+            27.008323
+          ],
+          [
+            106.57687,
+            27.008323
+          ],
+          [
+            106.57687,
+            25.981472
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B13000110180F310",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg03/items/B13000110180F310",
+    "name": "B13000110180F310",
+    "sensor": "WORLDVIEW-LEGION-03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg03/items/B13000110180F310/assets/collections/dg-archive/assets/browse/B13000110180F310.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B130001101810210": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T07:26:15.499781Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            90.854537,
+            29.225179
+          ],
+          [
+            90.994981,
+            29.225179
+          ],
+          [
+            90.994981,
+            29.355994
+          ],
+          [
+            90.854537,
+            29.355994
+          ],
+          [
+            90.854537,
+            29.225179
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B130001101810210",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg03/items/B130001101810210",
+    "name": "B130001101810210",
+    "sensor": "WORLDVIEW-LEGION-03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg03/items/B130001101810210/assets/collections/dg-archive/assets/browse/B130001101810210.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B130001101811A10": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T09:03:55.999793Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            77.949618,
+            36.290125
+          ],
+          [
+            78.130141,
+            36.290125
+          ],
+          [
+            78.130141,
+            36.398867
+          ],
+          [
+            77.949618,
+            36.398867
+          ],
+          [
+            77.949618,
+            36.290125
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B130001101811A10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg03/items/B130001101811A10",
+    "name": "B130001101811A10",
+    "sensor": "WORLDVIEW-LEGION-03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg03/items/B130001101811A10/assets/collections/dg-archive/assets/browse/B130001101811A10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B130001101811B10": {
+    "cloud_cover": 0.00020878119800043287,
+    "datetime": "2026-11-28T09:04:44.624777Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            79.178092,
+            37.483725
+          ],
+          [
+            79.306347,
+            37.483725
+          ],
+          [
+            79.306347,
+            38.015318
+          ],
+          [
+            79.178092,
+            38.015318
+          ],
+          [
+            79.178092,
+            37.483725
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B130001101811B10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg03/items/B130001101811B10",
+    "name": "B130001101811B10",
+    "sensor": "WORLDVIEW-LEGION-03",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg03/items/B130001101811B10/assets/collections/dg-archive/assets/browse/B130001101811B10.browse.tif",
     "type": "optical"
   },
   "MGP:B140001101C89F10": {
@@ -211783,6 +217947,834 @@
     "thumbnail_url": "https://api.maxar.com/analytics/v1/raster/browse/geotiff?function=browse&p=collect_identifier=%22B1500011025E5D10%22",
     "type": "optical"
   },
+  "MGP:B1500011025EF310": {
+    "cloud_cover": 38.33724348465148,
+    "datetime": "2026-11-27T23:31:31.749662Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            114.892593,
+            25.196768
+          ],
+          [
+            115.004604,
+            25.196768
+          ],
+          [
+            115.004604,
+            25.333161
+          ],
+          [
+            114.892593,
+            25.333161
+          ],
+          [
+            114.892593,
+            25.196768
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B1500011025EF310",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025EF310",
+    "name": "B1500011025EF310",
+    "sensor": "WORLDVIEW-LEGION-05",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025EF310/assets/collections/dg-archive/assets/browse/B1500011025EF310.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B1500011025F0F10": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T01:14:57.124599Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            125.129671,
+            39.832585
+          ],
+          [
+            125.295117,
+            39.832585
+          ],
+          [
+            125.295117,
+            39.995893
+          ],
+          [
+            125.129671,
+            39.995893
+          ],
+          [
+            125.129671,
+            39.832585
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B1500011025F0F10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F0F10",
+    "name": "B1500011025F0F10",
+    "sensor": "WORLDVIEW-LEGION-05",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F0F10/assets/collections/dg-archive/assets/browse/B1500011025F0F10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B1500011025F1010": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T01:11:05.749770Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            108.182547,
+            34.197586
+          ],
+          [
+            108.32849,
+            34.197586
+          ],
+          [
+            108.32849,
+            34.344192
+          ],
+          [
+            108.182547,
+            34.344192
+          ],
+          [
+            108.182547,
+            34.197586
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B1500011025F1010",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F1010",
+    "name": "B1500011025F1010",
+    "sensor": "WORLDVIEW-LEGION-05",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F1010/assets/collections/dg-archive/assets/browse/B1500011025F1010.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B1500011025F1110": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T01:13:37.999726Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            115.22275,
+            39.096865
+          ],
+          [
+            115.353537,
+            39.096865
+          ],
+          [
+            115.353537,
+            39.20626
+          ],
+          [
+            115.22275,
+            39.20626
+          ],
+          [
+            115.22275,
+            39.096865
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B1500011025F1110",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F1110",
+    "name": "B1500011025F1110",
+    "sensor": "WORLDVIEW-LEGION-05",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F1110/assets/collections/dg-archive/assets/browse/B1500011025F1110.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B1500011025F1210": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T02:51:46.499699Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            110.041138,
+            44.835876
+          ],
+          [
+            110.199128,
+            44.835876
+          ],
+          [
+            110.199128,
+            44.991815
+          ],
+          [
+            110.041138,
+            44.991815
+          ],
+          [
+            110.041138,
+            44.835876
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B1500011025F1210",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F1210",
+    "name": "B1500011025F1210",
+    "sensor": "WORLDVIEW-LEGION-05",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F1210/assets/collections/dg-archive/assets/browse/B1500011025F1210.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B1500011025F1810": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T02:52:44.749792Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            112.661487,
+            42.17689
+          ],
+          [
+            112.804159,
+            42.17689
+          ],
+          [
+            112.804159,
+            42.299541
+          ],
+          [
+            112.661487,
+            42.299541
+          ],
+          [
+            112.661487,
+            42.17689
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B1500011025F1810",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F1810",
+    "name": "B1500011025F1810",
+    "sensor": "WORLDVIEW-LEGION-05",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F1810/assets/collections/dg-archive/assets/browse/B1500011025F1810.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B1500011025F1910": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T02:53:00.374699Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            112.541096,
+            42.168668
+          ],
+          [
+            112.687973,
+            42.168668
+          ],
+          [
+            112.687973,
+            42.299767
+          ],
+          [
+            112.541096,
+            42.299767
+          ],
+          [
+            112.541096,
+            42.168668
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B1500011025F1910",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F1910",
+    "name": "B1500011025F1910",
+    "sensor": "WORLDVIEW-LEGION-05",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F1910/assets/collections/dg-archive/assets/browse/B1500011025F1910.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B1500011025F1A10": {
+    "cloud_cover": 9.977523773527622,
+    "datetime": "2026-11-28T02:53:58.124731Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            120.494752,
+            45.987169
+          ],
+          [
+            120.658025,
+            45.987169
+          ],
+          [
+            120.658025,
+            47.026792
+          ],
+          [
+            120.494752,
+            47.026792
+          ],
+          [
+            120.494752,
+            45.987169
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B1500011025F1A10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F1A10",
+    "name": "B1500011025F1A10",
+    "sensor": "WORLDVIEW-LEGION-05",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F1A10/assets/collections/dg-archive/assets/browse/B1500011025F1A10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B1500011025F1B10": {
+    "cloud_cover": 3.0563697422243195,
+    "datetime": "2026-11-28T02:54:38.124686Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            122.08209,
+            45.334051
+          ],
+          [
+            122.214044,
+            45.334051
+          ],
+          [
+            122.214044,
+            45.431177
+          ],
+          [
+            122.08209,
+            45.431177
+          ],
+          [
+            122.08209,
+            45.334051
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B1500011025F1B10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F1B10",
+    "name": "B1500011025F1B10",
+    "sensor": "WORLDVIEW-LEGION-05",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F1B10/assets/collections/dg-archive/assets/browse/B1500011025F1B10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B1500011025F2510": {
+    "cloud_cover": 25.66467419904689,
+    "datetime": "2026-11-28T04:25:05.499586Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            78.364411,
+            42.425215
+          ],
+          [
+            78.518298,
+            42.425215
+          ],
+          [
+            78.518298,
+            42.584467
+          ],
+          [
+            78.364411,
+            42.584467
+          ],
+          [
+            78.364411,
+            42.425215
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B1500011025F2510",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F2510",
+    "name": "B1500011025F2510",
+    "sensor": "WORLDVIEW-LEGION-05",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F2510/assets/collections/dg-archive/assets/browse/B1500011025F2510.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B1500011025F2610": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T04:31:24.249707Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            110.04053,
+            44.845232
+          ],
+          [
+            110.201288,
+            44.845232
+          ],
+          [
+            110.201288,
+            44.987748
+          ],
+          [
+            110.04053,
+            44.987748
+          ],
+          [
+            110.04053,
+            44.845232
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B1500011025F2610",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F2610",
+    "name": "B1500011025F2610",
+    "sensor": "WORLDVIEW-LEGION-05",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F2610/assets/collections/dg-archive/assets/browse/B1500011025F2610.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B1500011025F4210": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T06:16:22.874700Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            121.886565,
+            29.827147
+          ],
+          [
+            122.044097,
+            29.827147
+          ],
+          [
+            122.044097,
+            29.927455
+          ],
+          [
+            121.886565,
+            29.927455
+          ],
+          [
+            121.886565,
+            29.827147
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B1500011025F4210",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F4210",
+    "name": "B1500011025F4210",
+    "sensor": "WORLDVIEW-LEGION-05",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F4210/assets/collections/dg-archive/assets/browse/B1500011025F4210.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B1500011025F5110": {
+    "cloud_cover": 33.38246887317775,
+    "datetime": "2026-11-28T07:45:09.999598Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            78.373352,
+            42.436192
+          ],
+          [
+            78.506126,
+            42.436192
+          ],
+          [
+            78.506126,
+            42.589138
+          ],
+          [
+            78.373352,
+            42.589138
+          ],
+          [
+            78.373352,
+            42.436192
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B1500011025F5110",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F5110",
+    "name": "B1500011025F5110",
+    "sensor": "WORLDVIEW-LEGION-05",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F5110/assets/collections/dg-archive/assets/browse/B1500011025F5110.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B1500011025F5B10": {
+    "cloud_cover": 9.48467845655918,
+    "datetime": "2026-11-28T07:54:49.374709Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            110.380193,
+            21.170157
+          ],
+          [
+            110.492856,
+            21.170157
+          ],
+          [
+            110.492856,
+            21.260961
+          ],
+          [
+            110.380193,
+            21.260961
+          ],
+          [
+            110.380193,
+            21.170157
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B1500011025F5B10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F5B10",
+    "name": "B1500011025F5B10",
+    "sensor": "WORLDVIEW-LEGION-05",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F5B10/assets/collections/dg-archive/assets/browse/B1500011025F5B10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B1500011025F5D10": {
+    "cloud_cover": 23.794318788388285,
+    "datetime": "2026-11-28T07:51:13.499601Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            101.991402,
+            27.985147
+          ],
+          [
+            102.105851,
+            27.985147
+          ],
+          [
+            102.105851,
+            29.021932
+          ],
+          [
+            101.991402,
+            29.021932
+          ],
+          [
+            101.991402,
+            27.985147
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B1500011025F5D10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F5D10",
+    "name": "B1500011025F5D10",
+    "sensor": "WORLDVIEW-LEGION-05",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F5D10/assets/collections/dg-archive/assets/browse/B1500011025F5D10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B1500011025F5E10": {
+    "cloud_cover": 0.00665193140676154,
+    "datetime": "2026-11-28T07:52:09.374598Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            104.895482,
+            25.989195
+          ],
+          [
+            105.004524,
+            25.989195
+          ],
+          [
+            105.004524,
+            27.019632
+          ],
+          [
+            104.895482,
+            27.019632
+          ],
+          [
+            104.895482,
+            25.989195
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B1500011025F5E10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F5E10",
+    "name": "B1500011025F5E10",
+    "sensor": "WORLDVIEW-LEGION-05",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F5E10/assets/collections/dg-archive/assets/browse/B1500011025F5E10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B1500011025F6210": {
+    "cloud_cover": 0.0035317263286042825,
+    "datetime": "2026-11-28T07:52:55.499602Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            106.231096,
+            24.987906
+          ],
+          [
+            106.339022,
+            24.987906
+          ],
+          [
+            106.339022,
+            26.015021
+          ],
+          [
+            106.231096,
+            26.015021
+          ],
+          [
+            106.231096,
+            24.987906
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B1500011025F6210",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F6210",
+    "name": "B1500011025F6210",
+    "sensor": "WORLDVIEW-LEGION-05",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F6210/assets/collections/dg-archive/assets/browse/B1500011025F6210.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B1500011025F6310": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T07:46:34.749650Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            83.29336,
+            37.984274
+          ],
+          [
+            83.419962,
+            37.984274
+          ],
+          [
+            83.419962,
+            39.028776
+          ],
+          [
+            83.29336,
+            39.028776
+          ],
+          [
+            83.29336,
+            37.984274
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B1500011025F6310",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F6310",
+    "name": "B1500011025F6310",
+    "sensor": "WORLDVIEW-LEGION-05",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg05/items/B1500011025F6310/assets/collections/dg-archive/assets/browse/B1500011025F6310.browse.tif",
+    "type": "optical"
+  },
   "MGP:B1600011028FD510": {
     "cloud_cover": 99.77687363340422,
     "datetime": "2026-11-01T03:29:44.874681Z",
@@ -240947,6 +247939,236 @@
     "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg06/items/B160001102AF4410/assets/collections/dg-archive/assets/browse/B160001102AF4410.browse.tif",
     "type": "optical"
   },
+  "MGP:B160001102AFF410": {
+    "cloud_cover": 21.463398396899628,
+    "datetime": "2026-11-28T01:29:00.374591Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            106.646402,
+            28.92952
+          ],
+          [
+            106.758697,
+            28.92952
+          ],
+          [
+            106.758697,
+            30.484018
+          ],
+          [
+            106.646402,
+            30.484018
+          ],
+          [
+            106.646402,
+            28.92952
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B160001102AFF410",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg06/items/B160001102AFF410",
+    "name": "B160001102AFF410",
+    "sensor": "WORLDVIEW-LEGION-06",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg06/items/B160001102AFF410/assets/collections/dg-archive/assets/browse/B160001102AFF410.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B160001102AFF510": {
+    "cloud_cover": 3.560590883923377,
+    "datetime": "2026-11-28T01:30:23.124607Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            111.569036,
+            27.993263
+          ],
+          [
+            111.683863,
+            27.993263
+          ],
+          [
+            111.683863,
+            29.019753
+          ],
+          [
+            111.569036,
+            29.019753
+          ],
+          [
+            111.569036,
+            27.993263
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B160001102AFF510",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg06/items/B160001102AFF510",
+    "name": "B160001102AFF510",
+    "sensor": "WORLDVIEW-LEGION-06",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg06/items/B160001102AFF510/assets/collections/dg-archive/assets/browse/B160001102AFF510.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B160001102AFFA10": {
+    "cloud_cover": 0.0,
+    "datetime": "2026-11-28T03:02:37.999619Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            77.575261,
+            32.345395
+          ],
+          [
+            77.690953,
+            32.345395
+          ],
+          [
+            77.690953,
+            32.438457
+          ],
+          [
+            77.575261,
+            32.438457
+          ],
+          [
+            77.575261,
+            32.345395
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B160001102AFFA10",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg06/items/B160001102AFFA10",
+    "name": "B160001102AFFA10",
+    "sensor": "WORLDVIEW-LEGION-06",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg06/items/B160001102AFFA10/assets/collections/dg-archive/assets/browse/B160001102AFFA10.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B160001102B00210": {
+    "cloud_cover": 54.07353074619643,
+    "datetime": "2026-11-28T03:12:56.249688Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            106.631727,
+            10.75896
+          ],
+          [
+            106.734027,
+            10.75896
+          ],
+          [
+            106.734027,
+            10.933883
+          ],
+          [
+            106.631727,
+            10.933883
+          ],
+          [
+            106.631727,
+            10.75896
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B160001102B00210",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg06/items/B160001102B00210",
+    "name": "B160001102B00210",
+    "sensor": "WORLDVIEW-LEGION-06",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg06/items/B160001102B00210/assets/collections/dg-archive/assets/browse/B160001102B00210.browse.tif",
+    "type": "optical"
+  },
+  "MGP:B160001102B01110": {
+    "cloud_cover": 47.1635342133297,
+    "datetime": "2026-11-28T03:12:05.499708Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            106.580873,
+            10.990546
+          ],
+          [
+            106.685958,
+            10.990546
+          ],
+          [
+            106.685958,
+            12.019542
+          ],
+          [
+            106.580873,
+            12.019542
+          ],
+          [
+            106.580873,
+            10.990546
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "B160001102B01110",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/lg06/items/B160001102B01110",
+    "name": "B160001102B01110",
+    "sensor": "WORLDVIEW-LEGION-06",
+    "source": "MGP",
+    "thumbnail_url": "https://api.maxar.com/discovery/v1/collections/lg06/items/B160001102B01110/assets/collections/dg-archive/assets/browse/B160001102B01110.browse.tif",
+    "type": "optical"
+  },
   "MGP:C07000200024C300": {
     "cloud_cover": null,
     "datetime": "2026-11-05T13:36:01.000000Z",
@@ -242138,6 +249360,52 @@
     ],
     "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01-intrack-stereo/items/aa9fddce-3fbd-446a-9372-082400bec0dc-inv",
     "name": "aa9fddce-3fbd-446a-9372-082400bec0dc-inv",
+    "sensor": "-",
+    "source": "MGP",
+    "thumbnail_url": null,
+    "type": "optical"
+  },
+  "MGP:ab4edfad-bc43-4f4c-a9b7-29fb1c51e5ae-inv": {
+    "cloud_cover": null,
+    "datetime": "2026-11-28T05:26:52.196353Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            122.320182,
+            24.490459
+          ],
+          [
+            122.523767,
+            24.490459
+          ],
+          [
+            122.523767,
+            25.516367
+          ],
+          [
+            122.320182,
+            25.516367
+          ],
+          [
+            122.320182,
+            24.490459
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "ab4edfad-bc43-4f4c-a9b7-29fb1c51e5ae-inv",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01-intrack-stereo/items/ab4edfad-bc43-4f4c-a9b7-29fb1c51e5ae-inv",
+    "name": "ab4edfad-bc43-4f4c-a9b7-29fb1c51e5ae-inv",
     "sensor": "-",
     "source": "MGP",
     "thumbnail_url": null,
@@ -246324,6 +253592,52 @@
     ],
     "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01-intrack-stereo/items/eff732d8-6c0e-44fc-a80a-0cb946b2e3d2-inv",
     "name": "eff732d8-6c0e-44fc-a80a-0cb946b2e3d2-inv",
+    "sensor": "-",
+    "source": "MGP",
+    "thumbnail_url": null,
+    "type": "optical"
+  },
+  "MGP:f0a6ae6d-9609-4dcc-bdf4-21930fd1da34-inv": {
+    "cloud_cover": null,
+    "datetime": "2026-11-28T08:32:13.945705Z",
+    "download_url": null,
+    "first_seen": "2026-11-28T21:03:38.245487+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            78.949234,
+            36.994068
+          ],
+          [
+            79.156849,
+            36.994068
+          ],
+          [
+            79.156849,
+            38.014186
+          ],
+          [
+            78.949234,
+            38.014186
+          ],
+          [
+            78.949234,
+            36.994068
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "f0a6ae6d-9609-4dcc-bdf4-21930fd1da34-inv",
+    "links": [
+      {
+        "label": "Vantor Hub（旧MGP Pro）で開く",
+        "url": "https://pro.maxar.com"
+      }
+    ],
+    "metadata_url": "https://api.maxar.com/discovery/v1/collections/wv01-intrack-stereo/items/f0a6ae6d-9609-4dcc-bdf4-21930fd1da34-inv",
+    "name": "f0a6ae6d-9609-4dcc-bdf4-21930fd1da34-inv",
     "sensor": "-",
     "source": "MGP",
     "thumbnail_url": null,

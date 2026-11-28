@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T21:08:22.587719+00:00",
+  "generated_at": "2026-11-28T21:05:24.435639+00:00",
   "shards": [
     {
       "key": "2025-08_copernicus",
@@ -83,12 +83,12 @@
     },
     {
       "key": "2026-11_copernicus",
-      "count": 47322
+      "count": 49243
     },
     {
       "key": "2026-11_mgp",
-      "count": 5379
+      "count": 5538
     }
   ],
-  "total_count": 339313
+  "total_count": 341393
 }
