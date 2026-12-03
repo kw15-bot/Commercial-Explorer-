@@ -42407,6 +42407,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(971087f6-7b9a-4941-9eb1-caa397415c8b)/$value",
     "type": "optical"
   },
+  "Copernicus:03743a58-2d34-4e9c-b071-3d87b9f94435": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:12:39.417405Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(03743a58-2d34-4e9c-b071-3d87b9f94435)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            118.615242,
+            36.082096
+          ],
+          [
+            119.022324,
+            37.763107
+          ],
+          [
+            116.137543,
+            38.164165
+          ],
+          [
+            115.796303,
+            36.484722
+          ],
+          [
+            118.615242,
+            36.082096
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "03743a58-2d34-4e9c-b071-3d87b9f94435",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_SLC__1SDV_20261130T221239_20261130T221307_010572_015254_206A.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(03743a58-2d34-4e9c-b071-3d87b9f94435)",
+    "name": "S1C_IW_SLC__1SDV_20261130T221239_20261130T221307_010572_015254_206A.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(e301258c-aee2-4508-b82a-aef0a9d3fde2)/$value",
+    "type": "SAR"
+  },
   "Copernicus:0376aefe-3ce8-4c66-9d30-0170d0026451": {
     "cloud_cover": 52.514723078559,
     "datetime": "2026-11-24T03:00:31.025000Z",
@@ -64427,6 +64473,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(21463b41-22f7-45e3-8bfd-11f7522a163c)/$value",
     "type": "optical"
   },
+  "Copernicus:0516d0cb-8add-4cef-953e-f4a4729d0d00": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:10:06.822228Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(0516d0cb-8add-4cef-953e-f4a4729d0d00)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            118.2865,
+            47.053
+          ],
+          [
+            117.8551,
+            45.1011
+          ],
+          [
+            120.9585,
+            44.8216
+          ],
+          [
+            121.5022,
+            46.7695
+          ],
+          [
+            118.2865,
+            47.053
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "0516d0cb-8add-4cef-953e-f4a4729d0d00",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_RAW__0SDV_20261130T221006_20261130T221039_010572_015254_1F2F.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(0516d0cb-8add-4cef-953e-f4a4729d0d00)",
+    "name": "S1C_IW_RAW__0SDV_20261130T221006_20261130T221039_010572_015254_1F2F.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": null,
+    "type": "SAR"
+  },
   "Copernicus:0517a78e-67d3-4133-9b96-9a5906a9b9dd": {
     "cloud_cover": 47.597778374989,
     "datetime": "2026-11-02T03:08:59.024000Z",
@@ -77353,6 +77445,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(c8f83327-c153-4594-a316-73b4ddea15bf)/$value",
     "type": "optical"
   },
+  "Copernicus:061f8c17-a9c4-4d2b-a259-9906caf3c520": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:10:31.822365Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(061f8c17-a9c4-4d2b-a259-9906caf3c520)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            117.9526,
+            45.547
+          ],
+          [
+            117.5296,
+            43.5943
+          ],
+          [
+            120.5538,
+            43.3175
+          ],
+          [
+            121.0807,
+            45.2666
+          ],
+          [
+            117.9526,
+            45.547
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "061f8c17-a9c4-4d2b-a259-9906caf3c520",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_RAW__0SDV_20261130T221031_20261130T221104_010572_015254_5559.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(061f8c17-a9c4-4d2b-a259-9906caf3c520)",
+    "name": "S1C_IW_RAW__0SDV_20261130T221031_20261130T221104_010572_015254_5559.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": null,
+    "type": "SAR"
+  },
   "Copernicus:061fbcd3-cd9f-4fde-bc69-2ddc44151f8b": {
     "cloud_cover": 82.17314055364,
     "datetime": "2026-11-07T04:12:01.024000Z",
@@ -87244,6 +87382,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(cdbdce8b-ddc1-44bd-9102-c18854eb252c)/$value",
     "type": "optical"
+  },
+  "Copernicus:06e60383-03ae-42dd-9b60-c988dcc967b0": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:08:55.517974Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(06e60383-03ae-42dd-9b60-c988dcc967b0)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            122.272812,
+            49.693714
+          ],
+          [
+            122.748764,
+            51.187847
+          ],
+          [
+            119.022842,
+            51.596245
+          ],
+          [
+            118.662743,
+            50.100361
+          ],
+          [
+            122.272812,
+            49.693714
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "06e60383-03ae-42dd-9b60-c988dcc967b0",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T220855_20261130T220920_010572_015254_A95A_COG.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(06e60383-03ae-42dd-9b60-c988dcc967b0)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T220855_20261130T220920_010572_015254_A95A_COG.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(59db932c-8e8d-4e7d-a959-330911a644d4)/$value",
+    "type": "SAR"
   },
   "Copernicus:06e63489-fd97-4158-933f-3f9da713a362": {
     "cloud_cover": 1.650961262485,
@@ -100396,6 +100580,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(3259c59a-0f9a-4abb-9806-376e5e304b52)/$value",
     "type": "optical"
+  },
+  "Copernicus:07e7fb3a-23f6-46c5-8288-27cd336478ab": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:11:25.518168Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(07e7fb3a-23f6-46c5-8288-27cd336478ab)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            119.747948,
+            40.703247
+          ],
+          [
+            120.136162,
+            42.204433
+          ],
+          [
+            116.99247,
+            42.609055
+          ],
+          [
+            116.676491,
+            41.108864
+          ],
+          [
+            119.747948,
+            40.703247
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "07e7fb3a-23f6-46c5-8288-27cd336478ab",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T221125_20261130T221150_010572_015254_6018.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(07e7fb3a-23f6-46c5-8288-27cd336478ab)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T221125_20261130T221150_010572_015254_6018.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(be5b7e60-9cd1-442a-aca8-9c0cfc552e20)/$value",
+    "type": "SAR"
   },
   "Copernicus:07e8940a-25bb-4b8d-b039-67b80e38acef": {
     "cloud_cover": 83.767131238201,
@@ -118571,6 +118801,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(02e53f25-df4a-4958-ba1b-55dd07b3d62e)/$value",
     "type": "optical"
   },
+  "Copernicus:097b6015-3875-44ad-b7b6-7f5d6225f0f9": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:10:10.518104Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(097b6015-3875-44ad-b7b6-7f5d6225f0f9)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            120.944786,
+            45.204132
+          ],
+          [
+            121.371124,
+            46.701889
+          ],
+          [
+            117.970428,
+            47.106178
+          ],
+          [
+            117.635109,
+            45.608212
+          ],
+          [
+            120.944786,
+            45.204132
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "097b6015-3875-44ad-b7b6-7f5d6225f0f9",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T221010_20261130T221035_010572_015254_DF15.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(097b6015-3875-44ad-b7b6-7f5d6225f0f9)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T221010_20261130T221035_010572_015254_DF15.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(e4dca8fe-4f75-4609-ab9f-a2d9436b02a5)/$value",
+    "type": "SAR"
+  },
   "Copernicus:097cfd2a-cb65-4fa7-b516-343eb87f20f3": {
     "cloud_cover": 5.200739,
     "datetime": "2026-11-02T03:59:21.025000Z",
@@ -120728,6 +121004,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(168f190e-c6a0-48d3-a710-cf3da886696e)/$value",
     "type": "optical"
+  },
+  "Copernicus:09a42380-b26d-4abd-997c-e7dd87e98ee7": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:47:48.007599Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(09a42380-b26d-4abd-997c-e7dd87e98ee7)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            97.406517,
+            49.223125
+          ],
+          [
+            97.878738,
+            50.717194
+          ],
+          [
+            94.222519,
+            51.120861
+          ],
+          [
+            93.862175,
+            49.625164
+          ],
+          [
+            97.406517,
+            49.223125
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "09a42380-b26d-4abd-997c-e7dd87e98ee7",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T234748_20261130T234813_010573_01525A_F058_COG.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(09a42380-b26d-4abd-997c-e7dd87e98ee7)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T234748_20261130T234813_010573_01525A_F058_COG.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(8425f19b-b9a8-468c-84b4-977b0c302c8e)/$value",
+    "type": "SAR"
   },
   "Copernicus:09a7fe8b-e6cf-4a8e-9bbb-f0f0b676e31c": {
     "cloud_cover": 6.774008743177,
@@ -156622,6 +156944,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(2d1b4dbe-9a88-41d3-a481-1b998ef1f544)/$value",
     "type": "optical"
+  },
+  "Copernicus:0c9a69c9-1359-4146-ab48-5c5b2f9347fd": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:10:56.822731Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(0c9a69c9-1359-4146-ab48-5c5b2f9347fd)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            117.6253,
+            44.0403
+          ],
+          [
+            117.2097,
+            42.087
+          ],
+          [
+            120.1605,
+            41.8124
+          ],
+          [
+            120.6724,
+            43.7628
+          ],
+          [
+            117.6253,
+            44.0403
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "0c9a69c9-1359-4146-ab48-5c5b2f9347fd",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_RAW__0SDV_20261130T221056_20261130T221129_010572_015254_17D2.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(0c9a69c9-1359-4146-ab48-5c5b2f9347fd)",
+    "name": "S1C_IW_RAW__0SDV_20261130T221056_20261130T221129_010572_015254_17D2.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": null,
+    "type": "SAR"
   },
   "Copernicus:0c9afe7a-dedf-4a1f-9424-0ac061c97a3c": {
     "cloud_cover": 99.996811,
@@ -193054,6 +193422,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(e677e151-146d-4db1-85d3-2c64a598e013)/$value",
     "type": "optical"
+  },
+  "Copernicus:0f6f03dd-3a7a-4a7a-a6be-7f89641756ff": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:11:49.769554Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(0f6f03dd-3a7a-4a7a-a6be-7f89641756ff)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            119.35437,
+            39.126274
+          ],
+          [
+            119.765289,
+            40.747303
+          ],
+          [
+            116.751678,
+            41.145966
+          ],
+          [
+            116.414345,
+            39.525879
+          ],
+          [
+            119.35437,
+            39.126274
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "0f6f03dd-3a7a-4a7a-a6be-7f89641756ff",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_SLC__1SDV_20261130T221149_20261130T221216_010572_015254_7A48.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(0f6f03dd-3a7a-4a7a-a6be-7f89641756ff)",
+    "name": "S1C_IW_SLC__1SDV_20261130T221149_20261130T221216_010572_015254_7A48.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(0c7dfb6a-b319-4d90-a550-86f8ed329011)/$value",
+    "type": "SAR"
   },
   "Copernicus:0f6fa595-1061-4c9e-b246-c508ddde73c0": {
     "cloud_cover": 68.879169,
@@ -234552,6 +234966,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(e0322caf-ad0e-4258-8996-f31cf93f9775)/$value",
     "type": "optical"
+  },
+  "Copernicus:12b3b404-bd0c-4866-bdf3-fdc14d9f418b": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:08:01.821449Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(12b3b404-bd0c-4866-bdf3-fdc14d9f418b)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            120.0922,
+            54.5744
+          ],
+          [
+            119.5976,
+            52.6265
+          ],
+          [
+            123.2066,
+            52.3262
+          ],
+          [
+            123.8706,
+            54.2661
+          ],
+          [
+            120.0922,
+            54.5744
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "12b3b404-bd0c-4866-bdf3-fdc14d9f418b",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_RAW__0SDV_20261130T220801_20261130T220834_010572_015254_43C1.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(12b3b404-bd0c-4866-bdf3-fdc14d9f418b)",
+    "name": "S1C_IW_RAW__0SDV_20261130T220801_20261130T220834_010572_015254_43C1.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": null,
+    "type": "SAR"
   },
   "Copernicus:12b3efbc-3dec-4891-8043-a276e6004294": {
     "cloud_cover": 31.246804963941,
@@ -386321,6 +386781,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(71dcec70-dd0e-4e4a-a805-9af6e4bce861)/$value",
     "type": "SAR"
   },
+  "Copernicus:1eae9274-35d7-4e7a-87a9-33954912635b": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:10:35.518635Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(1eae9274-35d7-4e7a-87a9-33954912635b)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            120.541679,
+            43.703896
+          ],
+          [
+            120.944756,
+            45.204041
+          ],
+          [
+            117.636353,
+            45.607986
+          ],
+          [
+            117.317368,
+            44.10836
+          ],
+          [
+            120.541679,
+            43.703896
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "1eae9274-35d7-4e7a-87a9-33954912635b",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T221035_20261130T221100_010572_015254_2AA0_COG.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(1eae9274-35d7-4e7a-87a9-33954912635b)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T221035_20261130T221100_010572_015254_2AA0_COG.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(6fa6887e-3f61-4c27-b05c-c7c40f319671)/$value",
+    "type": "SAR"
+  },
   "Copernicus:1eaf492d-e237-4ff6-af21-3dc856756d8e": {
     "cloud_cover": 11.904924004897,
     "datetime": "2026-11-09T03:11:41.024000Z",
@@ -423480,6 +423986,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(1e58cec1-65a5-4060-b57a-a56f5466b40b)/$value",
     "type": "optical"
+  },
+  "Copernicus:21bba7e1-855c-4721-bc82-4fa2076a33fb": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:49:03.007810Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(21bba7e1-855c-4721-bc82-4fa2076a33fb)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            96.090393,
+            44.7332
+          ],
+          [
+            96.519417,
+            46.23016
+          ],
+          [
+            93.177567,
+            46.630302
+          ],
+          [
+            92.836784,
+            45.133034
+          ],
+          [
+            96.090393,
+            44.7332
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "21bba7e1-855c-4721-bc82-4fa2076a33fb",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T234903_20261130T234928_010573_01525A_9D57_COG.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(21bba7e1-855c-4721-bc82-4fa2076a33fb)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T234903_20261130T234928_010573_01525A_9D57_COG.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(0a9c098d-b342-4d3a-8af2-956593031755)/$value",
+    "type": "SAR"
   },
   "Copernicus:21bf0cd4-0dbe-43f6-9218-757373109550": {
     "cloud_cover": 0.043088775419,
@@ -549887,6 +550439,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(0d1052f2-d6e4-42be-bb31-678b05884f93)/$value",
     "type": "optical"
   },
+  "Copernicus:2c29a364-372c-4233-9270-a99f204b2a76": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:47:44.310494Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(2c29a364-372c-4233-9270-a99f204b2a76)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            94.5323,
+            51.0929
+          ],
+          [
+            94.0724,
+            49.1431
+          ],
+          [
+            97.4229,
+            48.8543
+          ],
+          [
+            98.0219,
+            50.7981
+          ],
+          [
+            94.5323,
+            51.0929
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "2c29a364-372c-4233-9270-a99f204b2a76",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_RAW__0SDV_20261130T234744_20261130T234816_010573_01525A_7305.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(2c29a364-372c-4233-9270-a99f204b2a76)",
+    "name": "S1C_IW_RAW__0SDV_20261130T234744_20261130T234816_010573_01525A_7305.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": null,
+    "type": "SAR"
+  },
   "Copernicus:2c2a72fa-c5f2-490b-aa2f-291172ac845f": {
     "cloud_cover": 89.70718743468,
     "datetime": "2026-11-10T03:19:41.026000Z",
@@ -606365,6 +606963,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(93e7176a-86b5-48ee-893c-9fd1199e9646)/$value",
     "type": "optical"
   },
+  "Copernicus:30f6fc0d-0ba5-4a65-8193-8c9fb696ad54": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:11:50.518701Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(30f6fc0d-0ba5-4a65-8193-8c9fb696ad54)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            119.377731,
+            39.199883
+          ],
+          [
+            119.747925,
+            40.703156
+          ],
+          [
+            116.67765,
+            41.108635
+          ],
+          [
+            116.374496,
+            39.606888
+          ],
+          [
+            119.377731,
+            39.199883
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "30f6fc0d-0ba5-4a65-8193-8c9fb696ad54",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T221150_20261130T221215_010572_015254_3E97.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(30f6fc0d-0ba5-4a65-8193-8c9fb696ad54)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T221150_20261130T221215_010572_015254_3E97.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(910f5a01-ec54-4dad-b257-1848c5e256b8)/$value",
+    "type": "SAR"
+  },
   "Copernicus:30fa70bc-5d30-49f1-bb5e-23c877041f03": {
     "cloud_cover": 48.588629015452,
     "datetime": "2026-11-20T02:30:09.024000Z",
@@ -613521,6 +614165,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(ec768280-625b-4377-8d64-8d7ca3f2876d)/$value",
     "type": "optical"
   },
+  "Copernicus:319bce71-44ac-4b52-aa56-197b6a06d24a": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:49:03.007810Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(319bce71-44ac-4b52-aa56-197b6a06d24a)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            96.090393,
+            44.7332
+          ],
+          [
+            96.519417,
+            46.23016
+          ],
+          [
+            93.177567,
+            46.630302
+          ],
+          [
+            92.836784,
+            45.133034
+          ],
+          [
+            96.090393,
+            44.7332
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "319bce71-44ac-4b52-aa56-197b6a06d24a",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T234903_20261130T234928_010573_01525A_59A6.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(319bce71-44ac-4b52-aa56-197b6a06d24a)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T234903_20261130T234928_010573_01525A_59A6.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(685d354e-2274-4283-9afd-fee17d656f7a)/$value",
+    "type": "SAR"
+  },
   "Copernicus:319c0d58-72a0-434c-87c2-789de058f9af": {
     "cloud_cover": 0.130803865388,
     "datetime": "2026-11-25T03:20:49.024000Z",
@@ -617917,6 +618607,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(b8513e27-864f-43d6-9cce-81ee037d4d2e)/$value",
     "type": "optical"
   },
+  "Copernicus:31eb5c9c-1e8d-4d49-9e1d-2a71a5a78c26": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:12:11.823830Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(31eb5c9c-1e8d-4d49-9e1d-2a71a5a78c26)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            116.6754,
+            39.5175
+          ],
+          [
+            116.2769,
+            37.5624
+          ],
+          [
+            119.0378,
+            37.2923
+          ],
+          [
+            119.5133,
+            39.2458
+          ],
+          [
+            116.6754,
+            39.5175
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "31eb5c9c-1e8d-4d49-9e1d-2a71a5a78c26",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_RAW__0SDV_20261130T221211_20261130T221244_010572_015254_F039.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(31eb5c9c-1e8d-4d49-9e1d-2a71a5a78c26)",
+    "name": "S1C_IW_RAW__0SDV_20261130T221211_20261130T221244_010572_015254_F039.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": null,
+    "type": "SAR"
+  },
   "Copernicus:31ebb251-5ff4-4c5d-9dad-9882115d3d2e": {
     "cloud_cover": 49.145579,
     "datetime": "2026-11-15T03:31:51.024000Z",
@@ -621596,6 +622332,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(938e8465-9541-442f-ab59-49ec4f4ed91d)/$value",
     "type": "optical"
+  },
+  "Copernicus:32381e0e-6bbe-4a80-9a3b-c29b6baa5a2c": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:50:18.008068Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(32381e0e-6bbe-4a80-9a3b-c29b6baa5a2c)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            94.926414,
+            40.228546
+          ],
+          [
+            95.302589,
+            41.731155
+          ],
+          [
+            92.209419,
+            42.132191
+          ],
+          [
+            91.903152,
+            40.630913
+          ],
+          [
+            94.926414,
+            40.228546
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "32381e0e-6bbe-4a80-9a3b-c29b6baa5a2c",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T235018_20261130T235043_010573_01525A_480D_COG.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(32381e0e-6bbe-4a80-9a3b-c29b6baa5a2c)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T235018_20261130T235043_010573_01525A_480D_COG.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(838c385c-bfde-4c03-8eb6-e22e822f2442)/$value",
+    "type": "SAR"
   },
   "Copernicus:323903ee-c9e3-403d-ab5b-4d8ffe300a30": {
     "cloud_cover": 79.656452,
@@ -628478,6 +629260,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(1355df84-d893-4f48-a267-65213be6da87)/$value",
     "type": "optical"
+  },
+  "Copernicus:32e2d998-7695-477f-bb5c-3752ee28970d": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:10:35.518635Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(32e2d998-7695-477f-bb5c-3752ee28970d)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            120.541679,
+            43.703896
+          ],
+          [
+            120.944756,
+            45.204041
+          ],
+          [
+            117.636353,
+            45.607986
+          ],
+          [
+            117.317368,
+            44.10836
+          ],
+          [
+            120.541679,
+            43.703896
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "32e2d998-7695-477f-bb5c-3752ee28970d",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T221035_20261130T221100_010572_015254_F1AC.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(32e2d998-7695-477f-bb5c-3752ee28970d)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T221035_20261130T221100_010572_015254_F1AC.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(b13b5863-b6cf-4afa-accb-9ee778b1b244)/$value",
+    "type": "SAR"
   },
   "Copernicus:32e3b6a1-45cf-466d-adb3-0975f1c6ba36": {
     "cloud_cover": 99.997641016453,
@@ -759521,6 +760349,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(6d477419-95de-4ebe-85d0-3370025ae399)/$value",
     "type": "optical"
   },
+  "Copernicus:3d373bd9-e4e8-45cb-b457-f38c1a3b2bc6": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:49:24.311287Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(3d373bd9-e4e8-45cb-b457-f38c1a3b2bc6)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            93.1587,
+            45.0716
+          ],
+          [
+            92.7383,
+            43.1188
+          ],
+          [
+            95.7399,
+            42.8428
+          ],
+          [
+            96.2616,
+            44.7922
+          ],
+          [
+            93.1587,
+            45.0716
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "3d373bd9-e4e8-45cb-b457-f38c1a3b2bc6",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_RAW__0SDV_20261130T234924_20261130T234956_010573_01525A_B49D.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(3d373bd9-e4e8-45cb-b457-f38c1a3b2bc6)",
+    "name": "S1C_IW_RAW__0SDV_20261130T234924_20261130T234956_010573_01525A_B49D.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": null,
+    "type": "SAR"
+  },
   "Copernicus:3d383368-1a0f-435c-85e0-1d83411869a0": {
     "cloud_cover": 39.461491,
     "datetime": "2026-11-11T04:30:21.025000Z",
@@ -762998,6 +763872,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(49eb0fc4-8ea1-4b40-834c-83c98ac93ea6)/$value",
     "type": "optical"
+  },
+  "Copernicus:3d8777e1-7a28-43a8-86f3-bb79c4f869eb": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:49:53.006998Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(3d8777e1-7a28-43a8-86f3-bb79c4f869eb)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            95.302612,
+            41.731247
+          ],
+          [
+            95.703262,
+            43.230949
+          ],
+          [
+            92.533478,
+            43.631516
+          ],
+          [
+            92.208122,
+            42.132431
+          ],
+          [
+            95.302612,
+            41.731247
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "3d8777e1-7a28-43a8-86f3-bb79c4f869eb",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T234953_20261130T235018_010573_01525A_6524_COG.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(3d8777e1-7a28-43a8-86f3-bb79c4f869eb)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T234953_20261130T235018_010573_01525A_6524_COG.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(08f6415b-2d77-40b4-a991-ede26a415a2d)/$value",
+    "type": "SAR"
   },
   "Copernicus:3d87bf2d-7682-409a-b37a-98c755abdbc1": {
     "cloud_cover": 43.454825615012,
@@ -811547,6 +812467,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(aa6021d4-05a7-41d2-b22d-6c1ffca092a6)/$value",
     "type": "optical"
   },
+  "Copernicus:41ad270d-d8cf-4592-b8cc-25a60c14e0ee": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:12:14.590395Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(41ad270d-d8cf-4592-b8cc-25a60c14e0ee)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            118.991081,
+            37.632996
+          ],
+          [
+            119.392838,
+            39.255344
+          ],
+          [
+            116.444618,
+            39.655327
+          ],
+          [
+            116.111343,
+            38.03421
+          ],
+          [
+            118.991081,
+            37.632996
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "41ad270d-d8cf-4592-b8cc-25a60c14e0ee",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_SLC__1SDV_20261130T221214_20261130T221241_010572_015254_4B58.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(41ad270d-d8cf-4592-b8cc-25a60c14e0ee)",
+    "name": "S1C_IW_SLC__1SDV_20261130T221214_20261130T221241_010572_015254_4B58.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(d27c4f95-aa02-4a21-bc14-af879bea0792)/$value",
+    "type": "SAR"
+  },
   "Copernicus:41ad3bc5-9a7e-4836-ad52-a2036bdf7e6c": {
     "cloud_cover": 0.0415,
     "datetime": "2026-11-05T04:59:59.024000Z",
@@ -828931,6 +829897,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(6b7c2a1b-e33d-441e-bb9f-4d9c99eaa069)/$value",
     "type": "optical"
   },
+  "Copernicus:4319dd9a-4e3a-4107-b7b2-cfd3d123a7de": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:49:01.574465Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(4319dd9a-4e3a-4107-b7b2-cfd3d123a7de)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            96.064606,
+            44.644073
+          ],
+          [
+            96.534515,
+            46.317291
+          ],
+          [
+            93.253914,
+            46.710217
+          ],
+          [
+            92.883377,
+            45.036591
+          ],
+          [
+            96.064606,
+            44.644073
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "4319dd9a-4e3a-4107-b7b2-cfd3d123a7de",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_SLC__1SDV_20261130T234901_20261130T234929_010573_01525A_9AF4.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(4319dd9a-4e3a-4107-b7b2-cfd3d123a7de)",
+    "name": "S1C_IW_SLC__1SDV_20261130T234901_20261130T234929_010573_01525A_9AF4.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(5c981ad5-7498-4cb3-8322-2338355e8a16)/$value",
+    "type": "SAR"
+  },
   "Copernicus:431a43ee-0042-4aed-bc82-f5bce47d7c4f": {
     "cloud_cover": 0.0,
     "datetime": "2026-11-04T05:42:41.024000Z",
@@ -836286,6 +837298,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(05824bc4-2101-4bdc-b874-e64c0bd9a057)/$value",
     "type": "optical"
+  },
+  "Copernicus:43c73091-2281-41ae-99b2-f8017b5c3201": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:12:40.518246Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(43c73091-2281-41ae-99b2-f8017b5c3201)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            118.609901,
+            36.083572
+          ],
+          [
+            119.005791,
+            37.696968
+          ],
+          [
+            116.067101,
+            38.105202
+          ],
+          [
+            115.733315,
+            36.493553
+          ],
+          [
+            118.609901,
+            36.083572
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "43c73091-2281-41ae-99b2-f8017b5c3201",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T221240_20261130T221307_010572_015254_9073.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(43c73091-2281-41ae-99b2-f8017b5c3201)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T221240_20261130T221307_010572_015254_9073.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(775535b4-8b91-4937-a6c3-659cc3086625)/$value",
+    "type": "SAR"
   },
   "Copernicus:43c77af4-6096-41f8-96e7-c67fc0993b46": {
     "cloud_cover": 15.031711905402,
@@ -853274,6 +854332,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(bd4a7767-579c-4be2-85f6-33083c75e4de)/$value",
     "type": "optical"
+  },
+  "Copernicus:451d220e-6927-45d2-8557-d4c83d045eda": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:47:19.310341Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(451d220e-6927-45d2-8557-d4c83d045eda)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            94.8993,
+            52.5967
+          ],
+          [
+            94.4258,
+            50.6477
+          ],
+          [
+            97.8823,
+            50.3544
+          ],
+          [
+            98.5071,
+            52.2966
+          ],
+          [
+            94.8993,
+            52.5967
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "451d220e-6927-45d2-8557-d4c83d045eda",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_RAW__0SDV_20261130T234719_20261130T234751_010573_01525A_659E.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(451d220e-6927-45d2-8557-d4c83d045eda)",
+    "name": "S1C_IW_RAW__0SDV_20261130T234719_20261130T234751_010573_01525A_659E.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": null,
+    "type": "SAR"
   },
   "Copernicus:451d2d21-c76d-4e12-9b4a-a9532a33923b": {
     "cloud_cover": 5.180656334916,
@@ -911403,6 +912507,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(d3468d5c-89ad-4346-8bce-d851cdaea140)/$value",
     "type": "optical"
   },
+  "Copernicus:49d3597e-2a1e-4d12-9011-40c7f3c0c010": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:10:59.153535Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(49d3597e-2a1e-4d12-9011-40c7f3c0c010)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            120.11412,
+            42.16943
+          ],
+          [
+            120.546814,
+            43.787998
+          ],
+          [
+            117.387146,
+            44.184296
+          ],
+          [
+            117.039742,
+            42.565983
+          ],
+          [
+            120.11412,
+            42.16943
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "49d3597e-2a1e-4d12-9011-40c7f3c0c010",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_SLC__1SDV_20261130T221059_20261130T221126_010572_015254_92B8.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(49d3597e-2a1e-4d12-9011-40c7f3c0c010)",
+    "name": "S1C_IW_SLC__1SDV_20261130T221059_20261130T221126_010572_015254_92B8.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(3bcb3876-6689-48cd-9fdf-5e7eff0bc803)/$value",
+    "type": "SAR"
+  },
   "Copernicus:49d51c3a-db33-421a-bb68-b40672b2d9bc": {
     "cloud_cover": null,
     "datetime": "2026-11-19T22:59:47.389874Z",
@@ -938404,6 +939554,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(418ee00f-a6da-4d73-85d1-126c6c509214)/$value",
     "type": "optical"
+  },
+  "Copernicus:4bff5db7-fd95-4a51-9e75-bed5ce13bdf9": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:09:19.853721Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(4bff5db7-fd95-4a51-9e75-bed5ce13bdf9)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            121.797188,
+            48.119015
+          ],
+          [
+            122.291428,
+            49.732571
+          ],
+          [
+            118.741875,
+            50.133339
+          ],
+          [
+            118.364006,
+            48.51812
+          ],
+          [
+            121.797188,
+            48.119015
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "4bff5db7-fd95-4a51-9e75-bed5ce13bdf9",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_SLC__1SDV_20261130T220919_20261130T220946_010572_015254_1D9D.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(4bff5db7-fd95-4a51-9e75-bed5ce13bdf9)",
+    "name": "S1C_IW_SLC__1SDV_20261130T220919_20261130T220946_010572_015254_1D9D.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(63434912-8310-4cf1-b758-ff6ea59b9c24)/$value",
+    "type": "SAR"
   },
   "Copernicus:4bff7c0e-ade1-4dbc-95a1-83ef55c9785b": {
     "cloud_cover": 71.309197,
@@ -975271,6 +976467,52 @@
     "sensor": "Sentinel-1",
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(f3f05a52-d293-419c-9141-791369ade59f)/$value",
+    "type": "SAR"
+  },
+  "Copernicus:4f055e21-6271-451a-bb58-8d6d03e868e7": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:11:50.518701Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(4f055e21-6271-451a-bb58-8d6d03e868e7)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            119.377731,
+            39.199883
+          ],
+          [
+            119.747925,
+            40.703156
+          ],
+          [
+            116.67765,
+            41.108635
+          ],
+          [
+            116.374496,
+            39.606888
+          ],
+          [
+            119.377731,
+            39.199883
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "4f055e21-6271-451a-bb58-8d6d03e868e7",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T221150_20261130T221215_010572_015254_6A28_COG.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(4f055e21-6271-451a-bb58-8d6d03e868e7)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T221150_20261130T221215_010572_015254_6A28_COG.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(23168237-a4a2-43b8-9a5a-9905ad5f7e13)/$value",
     "type": "SAR"
   },
   "Copernicus:4f069a8a-1b33-49ce-ac86-044678913062": {
@@ -1019037,6 +1020279,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(85242a64-1162-4f46-a7ad-3437718ac4dd)/$value",
     "type": "optical"
   },
+  "Copernicus:52c0d872-2d27-4f43-8f28-141783eebb3b": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:09:45.519027Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(52c0d872-2d27-4f43-8f28-141783eebb3b)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            121.371147,
+            46.701984
+          ],
+          [
+            121.81208,
+            48.198528
+          ],
+          [
+            118.311623,
+            48.603611
+          ],
+          [
+            117.969147,
+            47.106403
+          ],
+          [
+            121.371147,
+            46.701984
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "52c0d872-2d27-4f43-8f28-141783eebb3b",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T220945_20261130T221010_010572_015254_D6DA.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(52c0d872-2d27-4f43-8f28-141783eebb3b)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T220945_20261130T221010_010572_015254_D6DA.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(a9c2a52c-949a-431a-9b48-9959313abf8b)/$value",
+    "type": "SAR"
+  },
   "Copernicus:52c16ebe-4d43-4f7e-82a7-55432e70b2d8": {
     "cloud_cover": 5.332271,
     "datetime": "2026-11-25T02:30:31.025000Z",
@@ -1029617,6 +1030905,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(268718be-d2f3-4b61-8529-5f43779410b3)/$value",
     "type": "optical"
   },
+  "Copernicus:539d2785-fc0a-4cdf-9e2b-5e95996df537": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:47:22.282873Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(539d2785-fc0a-4cdf-9e2b-5e95996df537)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            97.867455,
+            50.633465
+          ],
+          [
+            98.398453,
+            52.251705
+          ],
+          [
+            94.671127,
+            52.65321
+          ],
+          [
+            94.273415,
+            51.032253
+          ],
+          [
+            97.867455,
+            50.633465
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "539d2785-fc0a-4cdf-9e2b-5e95996df537",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_SLC__1SDV_20261130T234722_20261130T234749_010573_01525A_1C4A.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(539d2785-fc0a-4cdf-9e2b-5e95996df537)",
+    "name": "S1C_IW_SLC__1SDV_20261130T234722_20261130T234749_010573_01525A_1C4A.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(38bf227e-680a-4dc8-aa9b-e1055484154e)/$value",
+    "type": "SAR"
+  },
   "Copernicus:539eddc0-39eb-41e9-8320-419ffff9b80e": {
     "cloud_cover": 99.204992684165,
     "datetime": "2026-11-14T03:50:19.024000Z",
@@ -1035476,6 +1036810,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(a3314174-8d46-457b-bdb5-137925c689a6)/$value",
     "type": "optical"
+  },
+  "Copernicus:541315ec-e9da-4b18-844d-9415573bb33f": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:48:11.926613Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(541315ec-e9da-4b18-844d-9415573bb33f)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            96.949722,
+            47.66486
+          ],
+          [
+            97.439415,
+            49.28598
+          ],
+          [
+            93.94931,
+            49.682755
+          ],
+          [
+            93.572823,
+            48.060181
+          ],
+          [
+            96.949722,
+            47.66486
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "541315ec-e9da-4b18-844d-9415573bb33f",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_SLC__1SDV_20261130T234811_20261130T234839_010573_01525A_C34E.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(541315ec-e9da-4b18-844d-9415573bb33f)",
+    "name": "S1C_IW_SLC__1SDV_20261130T234811_20261130T234839_010573_01525A_C34E.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(2e2d5903-285e-4ab1-8518-dddb153c5297)/$value",
+    "type": "SAR"
   },
   "Copernicus:5413972b-bd6d-4cf2-8281-7107499aa45f": {
     "cloud_cover": 12.872703478543,
@@ -1069155,6 +1070535,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(acdf58f4-bea1-44a6-aa36-e9dd5f6f0535)/$value",
     "type": "optical"
   },
+  "Copernicus:56a899e7-49b3-45e6-97a3-2948f90969c0": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:10:10.518104Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(56a899e7-49b3-45e6-97a3-2948f90969c0)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            120.944786,
+            45.204132
+          ],
+          [
+            121.371124,
+            46.701889
+          ],
+          [
+            117.970428,
+            47.106178
+          ],
+          [
+            117.635109,
+            45.608212
+          ],
+          [
+            120.944786,
+            45.204132
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "56a899e7-49b3-45e6-97a3-2948f90969c0",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T221010_20261130T221035_010572_015254_0006_COG.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(56a899e7-49b3-45e6-97a3-2948f90969c0)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T221010_20261130T221035_010572_015254_0006_COG.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(d9b5850a-484f-4457-a7da-6119320fa501)/$value",
+    "type": "SAR"
+  },
   "Copernicus:56aa141e-8777-4b64-a4cf-93139fde96a6": {
     "cloud_cover": 6.979508472529,
     "datetime": "2026-11-07T03:09:21.025000Z",
@@ -1091917,6 +1093343,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(6e832678-dd48-45f2-9271-5f606f2b381d)/$value",
     "type": "optical"
   },
+  "Copernicus:5848aed8-ae98-41bb-a114-26fd7eb8bfb5": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:12:36.823860Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(5848aed8-ae98-41bb-a114-26fd7eb8bfb5)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            116.3674,
+            38.009
+          ],
+          [
+            116.0028,
+            36.202
+          ],
+          [
+            118.7144,
+            35.9326
+          ],
+          [
+            119.1452,
+            37.7385
+          ],
+          [
+            116.3674,
+            38.009
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "5848aed8-ae98-41bb-a114-26fd7eb8bfb5",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_RAW__0SDV_20261130T221236_20261130T221306_010572_015254_B9C0.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(5848aed8-ae98-41bb-a114-26fd7eb8bfb5)",
+    "name": "S1C_IW_RAW__0SDV_20261130T221236_20261130T221306_010572_015254_B9C0.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": null,
+    "type": "SAR"
+  },
   "Copernicus:58490256-345e-4e91-bc87-97aef4bb39c2": {
     "cloud_cover": 15.416528,
     "datetime": "2026-11-05T02:28:51.025000Z",
@@ -1097194,6 +1098666,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(f20e5070-377a-4542-838f-05b31aef4d64)/$value",
     "type": "optical"
+  },
+  "Copernicus:58bae7a1-bb41-4354-a822-1282beac711d": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:48:59.311210Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(58bae7a1-bb41-4354-a822-1282beac711d)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            93.4902,
+            46.5778
+          ],
+          [
+            93.0618,
+            44.6257
+          ],
+          [
+            96.1407,
+            44.3472
+          ],
+          [
+            96.6786,
+            46.2954
+          ],
+          [
+            93.4902,
+            46.5778
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "58bae7a1-bb41-4354-a822-1282beac711d",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_RAW__0SDV_20261130T234859_20261130T234931_010573_01525A_0118.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(58bae7a1-bb41-4354-a822-1282beac711d)",
+    "name": "S1C_IW_RAW__0SDV_20261130T234859_20261130T234931_010573_01525A_0118.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": null,
+    "type": "SAR"
   },
   "Copernicus:58bb99fb-aacb-459e-a580-9d77d897968d": {
     "cloud_cover": 81.541282,
@@ -1131077,6 +1132595,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(69ad9c96-7735-4430-9f45-a8a4b0abed0b)/$value",
     "type": "optical"
   },
+  "Copernicus:5bc3ca46-ed0f-46d9-8e9a-e6b465adb534": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:48:38.008239Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(5bc3ca46-ed0f-46d9-8e9a-e6b465adb534)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            96.51944,
+            46.230247
+          ],
+          [
+            96.951233,
+            47.727642
+          ],
+          [
+            93.512703,
+            48.128311
+          ],
+          [
+            93.17617,
+            46.630539
+          ],
+          [
+            96.51944,
+            46.230247
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "5bc3ca46-ed0f-46d9-8e9a-e6b465adb534",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T234838_20261130T234903_010573_01525A_E319.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(5bc3ca46-ed0f-46d9-8e9a-e6b465adb534)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T234838_20261130T234903_010573_01525A_E319.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(8177f015-5e77-435f-bf28-7253f06ba93f)/$value",
+    "type": "SAR"
+  },
   "Copernicus:5bc4100d-9d1f-4154-8498-c2f91a8b0d98": {
     "cloud_cover": 7.221975496919,
     "datetime": "2026-11-05T02:28:51.025000Z",
@@ -1153712,6 +1155276,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(0533e631-820c-433f-b403-013012484399)/$value",
     "type": "optical"
+  },
+  "Copernicus:5d918509-f6c8-42a0-a080-cef9bf2b0c70": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:49:28.007381Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(5d918509-f6c8-42a0-a080-cef9bf2b0c70)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            95.7033,
+            43.231041
+          ],
+          [
+            96.09037,
+            44.733109
+          ],
+          [
+            92.83802,
+            45.132809
+          ],
+          [
+            92.53241,
+            43.631729
+          ],
+          [
+            95.7033,
+            43.231041
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "5d918509-f6c8-42a0-a080-cef9bf2b0c70",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T234928_20261130T234953_010573_01525A_1FD5.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(5d918509-f6c8-42a0-a080-cef9bf2b0c70)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T234928_20261130T234953_010573_01525A_1FD5.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(bc28335e-5c4d-46c5-bdb1-39049d9eac79)/$value",
+    "type": "SAR"
   },
   "Copernicus:5d91b4fb-5ebc-400c-9363-82729a5e6c85": {
     "cloud_cover": 0.0,
@@ -1185793,6 +1187403,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(34fb3372-337f-433e-ab92-6ab3a2398a7c)/$value",
     "type": "optical"
   },
+  "Copernicus:602dde0a-7f8c-4018-9ac7-c8a746a32a92": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:50:39.311562Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(602dde0a-7f8c-4018-9ac7-c8a746a32a92)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            92.199,
+            40.55
+          ],
+          [
+            91.8508,
+            38.8573
+          ],
+          [
+            94.6628,
+            38.5862
+          ],
+          [
+            95.0816,
+            40.2773
+          ],
+          [
+            92.199,
+            40.55
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "602dde0a-7f8c-4018-9ac7-c8a746a32a92",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_RAW__0SDV_20261130T235039_20261130T235107_010573_01525A_806B.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(602dde0a-7f8c-4018-9ac7-c8a746a32a92)",
+    "name": "S1C_IW_RAW__0SDV_20261130T235039_20261130T235107_010573_01525A_806B.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": null,
+    "type": "SAR"
+  },
   "Copernicus:602e97c1-83ac-4cf0-b457-3829e6978baa": {
     "cloud_cover": 99.44670705277,
     "datetime": "2026-11-19T03:00:19.024000Z",
@@ -1206602,6 +1208258,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(5c4742ae-2d23-4d52-8758-8f172b7ee925)/$value",
     "type": "optical"
+  },
+  "Copernicus:61e6759b-6557-4530-b4b9-729859043940": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:50:43.007590Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(61e6759b-6557-4530-b4b9-729859043940)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            94.515221,
+            38.734192
+          ],
+          [
+            94.926392,
+            40.228458
+          ],
+          [
+            91.904305,
+            40.630688
+          ],
+          [
+            91.55825,
+            39.13678
+          ],
+          [
+            94.515221,
+            38.734192
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "61e6759b-6557-4530-b4b9-729859043940",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T235043_20261130T235107_010573_01525A_52E6_COG.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(61e6759b-6557-4530-b4b9-729859043940)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T235043_20261130T235107_010573_01525A_52E6_COG.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(cd7c134a-be1d-4a75-b558-bde9be86435e)/$value",
+    "type": "SAR"
   },
   "Copernicus:61e6b804-a1db-4a46-ba52-b9a725a45583": {
     "cloud_cover": 0.256067612737,
@@ -1244895,6 +1246597,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(4568acb8-5fce-4227-bc67-48885ee392e5)/$value",
     "type": "optical"
   },
+  "Copernicus:64fd7d4d-ce44-4c6d-a2dd-0dc6a2e97e3e": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:48:38.008239Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(64fd7d4d-ce44-4c6d-a2dd-0dc6a2e97e3e)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            96.51944,
+            46.230247
+          ],
+          [
+            96.951233,
+            47.727642
+          ],
+          [
+            93.512703,
+            48.128311
+          ],
+          [
+            93.17617,
+            46.630539
+          ],
+          [
+            96.51944,
+            46.230247
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "64fd7d4d-ce44-4c6d-a2dd-0dc6a2e97e3e",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T234838_20261130T234903_010573_01525A_EADA_COG.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(64fd7d4d-ce44-4c6d-a2dd-0dc6a2e97e3e)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T234838_20261130T234903_010573_01525A_EADA_COG.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(9c397f75-3d13-44ff-adbc-209a287bc52f)/$value",
+    "type": "SAR"
+  },
   "Copernicus:64fd86cb-d41b-4051-b560-c51ccd387f3e": {
     "cloud_cover": 68.51505779692,
     "datetime": "2026-11-22T03:10:29.024000Z",
@@ -1256028,6 +1257776,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(1cddcf69-d4a6-4512-84c5-939479f0b116)/$value",
     "type": "optical"
+  },
+  "Copernicus:65df8f2e-55a8-4cbd-9b4c-0c816e54b8c2": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:08:26.821938Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(65df8f2e-55a8-4cbd-9b4c-0c816e54b8c2)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            119.7086,
+            53.0715
+          ],
+          [
+            119.2302,
+            51.1226
+          ],
+          [
+            122.7208,
+            50.8277
+          ],
+          [
+            123.3546,
+            52.7694
+          ],
+          [
+            119.7086,
+            53.0715
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "65df8f2e-55a8-4cbd-9b4c-0c816e54b8c2",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_RAW__0SDV_20261130T220826_20261130T220859_010572_015254_0196.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(65df8f2e-55a8-4cbd-9b4c-0c816e54b8c2)",
+    "name": "S1C_IW_RAW__0SDV_20261130T220826_20261130T220859_010572_015254_0196.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": null,
+    "type": "SAR"
   },
   "Copernicus:65e36fe8-6546-436d-97cd-a02c521623f3": {
     "cloud_cover": 97.026486308937,
@@ -1288646,6 +1290440,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(c54d9c70-b683-4803-9941-cd1a33c6af65)/$value",
     "type": "optical"
+  },
+  "Copernicus:68773ddd-821d-43cc-8c3c-1d6217531762": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:12:40.518246Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(68773ddd-821d-43cc-8c3c-1d6217531762)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            118.609901,
+            36.083572
+          ],
+          [
+            119.005791,
+            37.696968
+          ],
+          [
+            116.067101,
+            38.105202
+          ],
+          [
+            115.733315,
+            36.493553
+          ],
+          [
+            118.609901,
+            36.083572
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "68773ddd-821d-43cc-8c3c-1d6217531762",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T221240_20261130T221307_010572_015254_1829_COG.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(68773ddd-821d-43cc-8c3c-1d6217531762)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T221240_20261130T221307_010572_015254_1829_COG.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(c67e48ab-0f9a-4b35-829b-50a7c6afaaca)/$value",
+    "type": "SAR"
   },
   "Copernicus:6877989e-eb67-4c88-96dd-671ccb4eed73": {
     "cloud_cover": 100.0,
@@ -1336243,6 +1338083,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(0c830d64-bc54-4911-9610-6f5ee52472dc)/$value",
     "type": "optical"
   },
+  "Copernicus:6c16b966-8e00-4d9f-8fc7-c5b4749cc8a2": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:12:15.517768Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(6c16b966-8e00-4d9f-8fc7-c5b4749cc8a2)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            119.005814,
+            37.697056
+          ],
+          [
+            119.377701,
+            39.199791
+          ],
+          [
+            116.375626,
+            39.606655
+          ],
+          [
+            116.066101,
+            38.105415
+          ],
+          [
+            119.005814,
+            37.697056
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "6c16b966-8e00-4d9f-8fc7-c5b4749cc8a2",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T221215_20261130T221240_010572_015254_B14A.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(6c16b966-8e00-4d9f-8fc7-c5b4749cc8a2)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T221215_20261130T221240_010572_015254_B14A.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(d2a57d77-2c72-478a-b0ca-72c312607d17)/$value",
+    "type": "SAR"
+  },
   "Copernicus:6c17d4d6-20ae-434c-9135-df6f0ad55f8c": {
     "cloud_cover": 0.080458,
     "datetime": "2026-11-08T04:20:01.025000Z",
@@ -1338576,6 +1340462,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(2bdc0dd2-c4eb-4821-821a-878aa57a20ea)/$value",
     "type": "optical"
+  },
+  "Copernicus:6c40617a-4994-4b16-84fb-aba9dcdbf3dc": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:08:54.085267Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(6c40617a-4994-4b16-84fb-aba9dcdbf3dc)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            122.248672,
+            49.604347
+          ],
+          [
+            122.781303,
+            51.27285
+          ],
+          [
+            119.111717,
+            51.67564
+          ],
+          [
+            118.709869,
+            50.004768
+          ],
+          [
+            122.248672,
+            49.604347
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "6c40617a-4994-4b16-84fb-aba9dcdbf3dc",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_SLC__1SDV_20261130T220854_20261130T220922_010572_015254_C283.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(6c40617a-4994-4b16-84fb-aba9dcdbf3dc)",
+    "name": "S1C_IW_SLC__1SDV_20261130T220854_20261130T220922_010572_015254_C283.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(05c2aa81-366d-4ad5-9108-07707ef86143)/$value",
+    "type": "SAR"
   },
   "Copernicus:6c413f38-1749-4044-92e1-6eeb7d8fc73b": {
     "cloud_cover": 1.159459,
@@ -1348166,6 +1350098,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(ce9e8c5e-a8b4-42d1-a3d0-75d1e3237cb7)/$value",
     "type": "optical"
+  },
+  "Copernicus:6d0f431b-10f3-4e3c-a19a-2e2a37c982ba": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:48:13.007170Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(6d0f431b-10f3-4e3c-a19a-2e2a37c982ba)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            96.951248,
+            47.727734
+          ],
+          [
+            97.406487,
+            49.223038
+          ],
+          [
+            93.863518,
+            49.624939
+          ],
+          [
+            93.511253,
+            48.128548
+          ],
+          [
+            96.951248,
+            47.727734
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "6d0f431b-10f3-4e3c-a19a-2e2a37c982ba",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T234813_20261130T234838_010573_01525A_FC0D_COG.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(6d0f431b-10f3-4e3c-a19a-2e2a37c982ba)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T234813_20261130T234838_010573_01525A_FC0D_COG.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(265dc0f2-36cc-480d-ad9e-da08965adfd6)/$value",
+    "type": "SAR"
   },
   "Copernicus:6d1018f5-d831-4db8-93a5-3a1d418e8782": {
     "cloud_cover": 3.809647090252,
@@ -1358956,6 +1360934,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(66ede9be-1b20-4ab9-8983-3bda2246109a)/$value",
     "type": "optical"
+  },
+  "Copernicus:6dff0211-37a6-4797-9fb7-4711f93654d2": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:08:04.437416Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(6dff0211-37a6-4797-9fb7-4711f93654d2)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            123.229774,
+            52.619038
+          ],
+          [
+            123.795586,
+            54.235558
+          ],
+          [
+            119.860939,
+            54.644608
+          ],
+          [
+            119.445549,
+            53.024281
+          ],
+          [
+            123.229774,
+            52.619038
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "6dff0211-37a6-4797-9fb7-4711f93654d2",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_SLC__1SDV_20261130T220804_20261130T220831_010572_015254_3B0E.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(6dff0211-37a6-4797-9fb7-4711f93654d2)",
+    "name": "S1C_IW_SLC__1SDV_20261130T220804_20261130T220831_010572_015254_3B0E.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(92d32a8f-617f-43f8-aebb-49214304da9d)/$value",
+    "type": "SAR"
   },
   "Copernicus:6e00e300-a21f-4586-ae16-fc34eb8eb4cc": {
     "cloud_cover": 36.856565,
@@ -1380324,6 +1382348,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(7703d471-483a-45c6-ae51-f2b77a9905ca)/$value",
     "type": "optical"
+  },
+  "Copernicus:6fcbd90e-7bab-430b-9a4f-909e7d07abee": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:49:28.007381Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(6fcbd90e-7bab-430b-9a4f-909e7d07abee)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            95.7033,
+            43.231041
+          ],
+          [
+            96.09037,
+            44.733109
+          ],
+          [
+            92.83802,
+            45.132809
+          ],
+          [
+            92.53241,
+            43.631729
+          ],
+          [
+            95.7033,
+            43.231041
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "6fcbd90e-7bab-430b-9a4f-909e7d07abee",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T234928_20261130T234953_010573_01525A_479D_COG.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(6fcbd90e-7bab-430b-9a4f-909e7d07abee)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T234928_20261130T234953_010573_01525A_479D_COG.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(4075bc75-6740-497d-b843-22847b98a6c1)/$value",
+    "type": "SAR"
   },
   "Copernicus:6fce297d-5fbd-4bab-bb3e-23e526f4a076": {
     "cloud_cover": 99.999589,
@@ -1457837,6 +1459907,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(bfa8c2cd-721e-4a33-a126-7122a65b21ca)/$value",
     "type": "optical"
   },
+  "Copernicus:760e7023-3708-4094-9aa5-554e9ade1c02": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:49:27.347030Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(760e7023-3708-4094-9aa5-554e9ade1c02)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            95.690132,
+            43.151054
+          ],
+          [
+            96.130966,
+            44.768623
+          ],
+          [
+            92.929466,
+            45.163464
+          ],
+          [
+            92.57785,
+            43.545887
+          ],
+          [
+            95.690132,
+            43.151054
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "760e7023-3708-4094-9aa5-554e9ade1c02",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_SLC__1SDV_20261130T234927_20261130T234954_010573_01525A_F489.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(760e7023-3708-4094-9aa5-554e9ade1c02)",
+    "name": "S1C_IW_SLC__1SDV_20261130T234927_20261130T234954_010573_01525A_F489.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(09c20c1b-bab6-41c2-95c2-3341bd216283)/$value",
+    "type": "SAR"
+  },
   "Copernicus:760ee90d-8ef7-4189-a822-fa4536983dc5": {
     "cloud_cover": 46.009633756722,
     "datetime": "2026-11-14T04:40:41.025000Z",
@@ -1478112,6 +1480228,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(b4d09d4f-ccb3-4fb5-8269-cc2a783fe4d3)/$value",
     "type": "optical"
+  },
+  "Copernicus:77a6d6ed-3721-45cd-99ed-67e4dc983a43": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:09:20.518496Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(77a6d6ed-3721-45cd-99ed-67e4dc983a43)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            121.812111,
+            48.198616
+          ],
+          [
+            122.272781,
+            49.693623
+          ],
+          [
+            118.664108,
+            50.10014
+          ],
+          [
+            118.310165,
+            48.603848
+          ],
+          [
+            121.812111,
+            48.198616
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "77a6d6ed-3721-45cd-99ed-67e4dc983a43",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T220920_20261130T220945_010572_015254_F1F3.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(77a6d6ed-3721-45cd-99ed-67e4dc983a43)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T220920_20261130T220945_010572_015254_F1F3.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(aeb907df-a670-4324-b381-10f480b05be0)/$value",
+    "type": "SAR"
   },
   "Copernicus:77a86f14-e2b9-4569-b5a5-cfffd0e7f66b": {
     "cloud_cover": 99.932438,
@@ -1546427,6 +1548589,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(428427b3-7275-4671-a0f7-5972d2740c35)/$value",
     "type": "optical"
   },
+  "Copernicus:7d1c79d9-8f1d-4e1b-aa46-979a89b7a49b": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:11:46.823463Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(7d1c79d9-8f1d-4e1b-aa46-979a89b7a49b)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            116.9874,
+            41.0256
+          ],
+          [
+            116.5839,
+            39.0711
+          ],
+          [
+            119.4035,
+            38.7998
+          ],
+          [
+            119.8898,
+            40.7523
+          ],
+          [
+            116.9874,
+            41.0256
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "7d1c79d9-8f1d-4e1b-aa46-979a89b7a49b",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_RAW__0SDV_20261130T221146_20261130T221219_010572_015254_E19B.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(7d1c79d9-8f1d-4e1b-aa46-979a89b7a49b)",
+    "name": "S1C_IW_RAW__0SDV_20261130T221146_20261130T221219_010572_015254_E19B.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": null,
+    "type": "SAR"
+  },
   "Copernicus:7d1dd2b0-37ba-4e39-b8ee-67b5f64361f2": {
     "cloud_cover": 34.774345,
     "datetime": "2026-11-01T03:39:09.024000Z",
@@ -1591430,6 +1593638,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(48d8d24f-5163-4f7d-ac24-2569d448ed79)/$value",
     "type": "optical"
+  },
+  "Copernicus:80ebfb92-1d2f-4bc6-8bc5-79ca1a767732": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:08:30.518946Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(80ebfb92-1d2f-4bc6-8bc5-79ca1a767732)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            122.748795,
+            51.187935
+          ],
+          [
+            123.25174,
+            52.679821
+          ],
+          [
+            119.398071,
+            53.090988
+          ],
+          [
+            119.021301,
+            51.596478
+          ],
+          [
+            122.748795,
+            51.187935
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "80ebfb92-1d2f-4bc6-8bc5-79ca1a767732",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T220830_20261130T220855_010572_015254_A264_COG.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(80ebfb92-1d2f-4bc6-8bc5-79ca1a767732)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T220830_20261130T220855_010572_015254_A264_COG.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(7c1cc3c8-b1a9-42b7-8d47-4b4561da370b)/$value",
+    "type": "SAR"
   },
   "Copernicus:80f16213-1eae-4113-862a-c47da65ca157": {
     "cloud_cover": 3.231333,
@@ -1641978,6 +1644232,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(218a0566-0d7d-4406-af10-c7449f0dd170)/$value",
     "type": "optical"
+  },
+  "Copernicus:850516bd-49b8-4994-a1bc-1b885d229247": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:50:41.817778Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(850516bd-49b8-4994-a1bc-1b885d229247)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            94.534836,
+            38.730614
+          ],
+          [
+            94.929466,
+            40.302132
+          ],
+          [
+            91.964455,
+            40.696693
+          ],
+          [
+            91.638992,
+            39.126205
+          ],
+          [
+            94.534836,
+            38.730614
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "850516bd-49b8-4994-a1bc-1b885d229247",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_SLC__1SDV_20261130T235041_20261130T235107_010573_01525A_5479.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(850516bd-49b8-4994-a1bc-1b885d229247)",
+    "name": "S1C_IW_SLC__1SDV_20261130T235041_20261130T235107_010573_01525A_5479.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(fc18cf62-108e-4ca2-8836-cd7c9196e4d0)/$value",
+    "type": "SAR"
   },
   "Copernicus:8507961c-24b8-402b-b91f-d23d1c3f37cd": {
     "cloud_cover": 30.351429946572,
@@ -1798781,6 +1801081,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(4f11a9d8-a0c1-43b2-83f5-19cdb7c68436)/$value",
     "type": "optical"
   },
+  "Copernicus:918667a6-d0d8-412c-9634-44540d0b0dc7": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:09:16.822075Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(918667a6-d0d8-412c-9634-44540d0b0dc7)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            118.978,
+            50.0635
+          ],
+          [
+            118.5261,
+            48.113
+          ],
+          [
+            121.8076,
+            47.8269
+          ],
+          [
+            122.3911,
+            49.7719
+          ],
+          [
+            118.978,
+            50.0635
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "918667a6-d0d8-412c-9634-44540d0b0dc7",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_RAW__0SDV_20261130T220916_20261130T220949_010572_015254_6C09.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(918667a6-d0d8-412c-9634-44540d0b0dc7)",
+    "name": "S1C_IW_RAW__0SDV_20261130T220916_20261130T220949_010572_015254_6C09.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": null,
+    "type": "SAR"
+  },
   "Copernicus:918a8b5a-777b-4d91-a1f6-3c0ffe8f465a": {
     "cloud_cover": 94.699508,
     "datetime": "2026-11-05T05:50:21.025000Z",
@@ -1810354,6 +1812700,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(846fbc12-c8ca-4339-bad9-f17981f0a833)/$value",
     "type": "optical"
+  },
+  "Copernicus:92887474-332c-46c9-a0c9-9482c310c264": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:08:05.518443Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(92887474-332c-46c9-a0c9-9482c310c264)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            123.25177,
+            52.679909
+          ],
+          [
+            123.773232,
+            54.171024
+          ],
+          [
+            119.780258,
+            54.585526
+          ],
+          [
+            119.396469,
+            53.091221
+          ],
+          [
+            123.25177,
+            52.679909
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "92887474-332c-46c9-a0c9-9482c310c264",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T220805_20261130T220830_010572_015254_85FA_COG.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(92887474-332c-46c9-a0c9-9482c310c264)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T220805_20261130T220830_010572_015254_85FA_COG.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(934e1140-c328-4a0d-883c-fc3c9fb4c1b2)/$value",
+    "type": "SAR"
   },
   "Copernicus:928999f4-bc5c-411d-9ab8-2c823147cacf": {
     "cloud_cover": 44.081441,
@@ -1830085,6 +1832477,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(4edbcd27-556a-4d98-ba79-f47585615259)/$value",
     "type": "optical"
   },
+  "Copernicus:941d003e-aae4-4789-bd34-c7ee01e88fe3": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:47:47.099605Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(941d003e-aae4-4789-bd34-c7ee01e88fe3)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            97.408798,
+            49.14843
+          ],
+          [
+            97.918427,
+            50.768635
+          ],
+          [
+            94.310577,
+            51.168152
+          ],
+          [
+            93.923843,
+            49.545883
+          ],
+          [
+            97.408798,
+            49.14843
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "941d003e-aae4-4789-bd34-c7ee01e88fe3",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_SLC__1SDV_20261130T234747_20261130T234814_010573_01525A_D5C5.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(941d003e-aae4-4789-bd34-c7ee01e88fe3)",
+    "name": "S1C_IW_SLC__1SDV_20261130T234747_20261130T234814_010573_01525A_D5C5.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(512fc236-d194-4160-97c5-0f371f1db439)/$value",
+    "type": "SAR"
+  },
   "Copernicus:941deea1-056e-49c2-a500-0ea236a6e7c0": {
     "cloud_cover": 99.999982,
     "datetime": "2026-11-03T03:29:11.025000Z",
@@ -1834568,6 +1837006,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(8a008ed0-1f42-40fa-b5c9-616e9d5b235b)/$value",
     "type": "optical"
+  },
+  "Copernicus:947c185e-31e5-424f-bbd7-8678364931d0": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:12:15.517768Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(947c185e-31e5-424f-bbd7-8678364931d0)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            119.005814,
+            37.697056
+          ],
+          [
+            119.377701,
+            39.199791
+          ],
+          [
+            116.375511,
+            39.60667
+          ],
+          [
+            116.065994,
+            38.105431
+          ],
+          [
+            119.005814,
+            37.697056
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "947c185e-31e5-424f-bbd7-8678364931d0",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_OCN__2SDV_20261130T221215_20261130T221240_010572_015254_7C5B.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(947c185e-31e5-424f-bbd7-8678364931d0)",
+    "name": "S1C_IW_OCN__2SDV_20261130T221215_20261130T221240_010572_015254_7C5B.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": null,
+    "type": "SAR"
   },
   "Copernicus:947d0f11-0f32-4c56-9710-10c33c15aa73": {
     "cloud_cover": 0.322674,
@@ -1941797,6 +1944281,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(99f11bfb-ddc4-4199-97d6-0ef082157b4a)/$value",
     "type": "optical"
   },
+  "Copernicus:9cb8657b-dbda-4f1d-9c06-b68b06556b28": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:48:34.311135Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(9cb8657b-dbda-4f1d-9c06-b68b06556b28)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            93.829,
+            48.0834
+          ],
+          [
+            93.3914,
+            46.132
+          ],
+          [
+            96.5538,
+            45.8506
+          ],
+          [
+            97.1098,
+            47.7974
+          ],
+          [
+            93.829,
+            48.0834
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "9cb8657b-dbda-4f1d-9c06-b68b06556b28",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_RAW__0SDV_20261130T234834_20261130T234906_010573_01525A_D39B.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(9cb8657b-dbda-4f1d-9c06-b68b06556b28)",
+    "name": "S1C_IW_RAW__0SDV_20261130T234834_20261130T234906_010573_01525A_D39B.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": null,
+    "type": "SAR"
+  },
   "Copernicus:9cb9b7f8-f90f-418b-a0bc-19bb1ff41e16": {
     "cloud_cover": 34.612072,
     "datetime": "2026-11-11T02:49:31.024000Z",
@@ -1985229,6 +1987759,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(c363e2d9-0c72-4794-b0fc-4aa69286f6c9)/$value",
     "type": "optical"
   },
+  "Copernicus:a034f90f-3183-41bd-a7cb-255b61989db8": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:12:15.517768Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(a034f90f-3183-41bd-a7cb-255b61989db8)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            119.005814,
+            37.697056
+          ],
+          [
+            119.377701,
+            39.199791
+          ],
+          [
+            116.375626,
+            39.606655
+          ],
+          [
+            116.066101,
+            38.105415
+          ],
+          [
+            119.005814,
+            37.697056
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "a034f90f-3183-41bd-a7cb-255b61989db8",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T221215_20261130T221240_010572_015254_28FE_COG.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(a034f90f-3183-41bd-a7cb-255b61989db8)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T221215_20261130T221240_010572_015254_28FE_COG.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(089f8df4-88e7-4526-892c-fc905484c12c)/$value",
+    "type": "SAR"
+  },
   "Copernicus:a035ea5c-fa52-46d8-8c46-2efebe8df39b": {
     "cloud_cover": 97.391156095413,
     "datetime": "2026-11-15T03:20:09.024000Z",
@@ -2008434,6 +2011010,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(e054c5fc-28b1-4739-8cce-c60e982943f6)/$value",
     "type": "optical"
+  },
+  "Copernicus:a20aa544-a5c5-4b0e-8b01-0115e4f540ad": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:49:52.171983Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(a20aa544-a5c5-4b0e-8b01-0115e4f540ad)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            95.303665,
+            41.660202
+          ],
+          [
+            95.7323,
+            43.278854
+          ],
+          [
+            92.609909,
+            43.674259
+          ],
+          [
+            92.26413,
+            42.055973
+          ],
+          [
+            95.303665,
+            41.660202
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "a20aa544-a5c5-4b0e-8b01-0115e4f540ad",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_SLC__1SDV_20261130T234952_20261130T235019_010573_01525A_AAEA.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(a20aa544-a5c5-4b0e-8b01-0115e4f540ad)",
+    "name": "S1C_IW_SLC__1SDV_20261130T234952_20261130T235019_010573_01525A_AAEA.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(35656aff-15ca-4b8c-b85c-2fa49b122ee8)/$value",
+    "type": "SAR"
   },
   "Copernicus:a20afd05-0ed7-4666-9e04-ec1330c8cabd": {
     "cloud_cover": 29.13738839619,
@@ -2096165,6 +2098787,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(90bcf946-814b-433a-8c3f-fc631415b671)/$value",
     "type": "optical"
   },
+  "Copernicus:a9134238-a413-4808-8118-fcaaebe3e843": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:47:23.008029Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(a9134238-a413-4808-8118-fcaaebe3e843)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            97.878769,
+            50.717285
+          ],
+          [
+            98.373825,
+            52.209663
+          ],
+          [
+            94.593971,
+            52.615864
+          ],
+          [
+            94.220993,
+            51.121098
+          ],
+          [
+            97.878769,
+            50.717285
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "a9134238-a413-4808-8118-fcaaebe3e843",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T234723_20261130T234748_010573_01525A_73A0_COG.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(a9134238-a413-4808-8118-fcaaebe3e843)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T234723_20261130T234748_010573_01525A_73A0_COG.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(76b46727-f963-4cb3-b581-7c383a99b335)/$value",
+    "type": "SAR"
+  },
   "Copernicus:a919357f-e7e2-494d-9261-1a77c2f55f20": {
     "cloud_cover": 16.843295,
     "datetime": "2026-11-24T03:50:59.024000Z",
@@ -2101740,6 +2104408,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(48695acf-cff8-423c-bd62-265cc80b5eb5)/$value",
     "type": "optical"
+  },
+  "Copernicus:a98915e3-5d43-4e8f-a60b-05c71173c103": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:50:14.311424Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(a98915e3-5d43-4e8f-a60b-05c71173c103)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            92.5138,
+            42.0577
+          ],
+          [
+            92.1067,
+            40.1037
+          ],
+          [
+            94.9701,
+            39.8314
+          ],
+          [
+            95.4644,
+            41.7832
+          ],
+          [
+            92.5138,
+            42.0577
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "a98915e3-5d43-4e8f-a60b-05c71173c103",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_RAW__0SDV_20261130T235014_20261130T235046_010573_01525A_47AE.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(a98915e3-5d43-4e8f-a60b-05c71173c103)",
+    "name": "S1C_IW_RAW__0SDV_20261130T235014_20261130T235046_010573_01525A_47AE.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": null,
+    "type": "SAR"
   },
   "Copernicus:a98a11eb-2a10-48c8-a11e-527f6f931eb2": {
     "cloud_cover": 29.579705,
@@ -2131388,6 +2134102,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(1b08ecf8-1953-46f2-9d90-7c86c3060538)/$value",
     "type": "optical"
+  },
+  "Copernicus:abefb0ca-dc48-42e8-a448-22e2f70d095d": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:10:34.332693Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(abefb0ca-dc48-42e8-a448-22e2f70d095d)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            120.51442,
+            43.65855
+          ],
+          [
+            120.959991,
+            45.275757
+          ],
+          [
+            117.714218,
+            45.672417
+          ],
+          [
+            117.360634,
+            44.055061
+          ],
+          [
+            120.51442,
+            43.65855
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "abefb0ca-dc48-42e8-a448-22e2f70d095d",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_SLC__1SDV_20261130T221034_20261130T221101_010572_015254_A250.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(abefb0ca-dc48-42e8-a448-22e2f70d095d)",
+    "name": "S1C_IW_SLC__1SDV_20261130T221034_20261130T221101_010572_015254_A250.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(75dc747f-b5ca-491f-8b29-7d1e0e836890)/$value",
+    "type": "SAR"
   },
   "Copernicus:abf20ba0-391d-44de-96c9-547ebe650374": {
     "cloud_cover": 98.092418406044,
@@ -2193627,6 +2196387,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(7961dc44-6fe2-4e83-b4de-46d7610c0644)/$value",
     "type": "optical"
   },
+  "Copernicus:b10a9a76-c7da-4894-92fb-36fb98f167ec": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:49:53.006998Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(b10a9a76-c7da-4894-92fb-36fb98f167ec)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            95.302612,
+            41.731247
+          ],
+          [
+            95.703262,
+            43.230949
+          ],
+          [
+            92.533478,
+            43.631516
+          ],
+          [
+            92.208122,
+            42.132431
+          ],
+          [
+            95.302612,
+            41.731247
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "b10a9a76-c7da-4894-92fb-36fb98f167ec",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T234953_20261130T235018_010573_01525A_6A50.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(b10a9a76-c7da-4894-92fb-36fb98f167ec)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T234953_20261130T235018_010573_01525A_6A50.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(ccba8f4c-daa8-4ffc-a107-44841b1e0a57)/$value",
+    "type": "SAR"
+  },
   "Copernicus:b10c107f-9228-437c-ba87-3efba6b92942": {
     "cloud_cover": 1.439435,
     "datetime": "2026-11-09T03:11:41.024000Z",
@@ -2215359,6 +2218165,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(6c9cf879-d769-446b-8470-c6cb75b6fb3b)/$value",
     "type": "optical"
   },
+  "Copernicus:b2f5a536-4359-4944-b831-5ea4e99e17fd": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:47:48.007599Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(b2f5a536-4359-4944-b831-5ea4e99e17fd)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            97.406517,
+            49.223125
+          ],
+          [
+            97.878738,
+            50.717194
+          ],
+          [
+            94.222519,
+            51.120861
+          ],
+          [
+            93.862175,
+            49.625164
+          ],
+          [
+            97.406517,
+            49.223125
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "b2f5a536-4359-4944-b831-5ea4e99e17fd",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T234748_20261130T234813_010573_01525A_5895.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(b2f5a536-4359-4944-b831-5ea4e99e17fd)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T234748_20261130T234813_010573_01525A_5895.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(c38ffe00-8370-44d9-a191-228f6ca0fb2a)/$value",
+    "type": "SAR"
+  },
   "Copernicus:b2f5b669-88b7-4527-a8ec-543e56c86baa": {
     "cloud_cover": 28.281735914605,
     "datetime": "2026-11-04T02:59:01.025000Z",
@@ -2219338,6 +2222190,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(6e266317-29b6-4db8-8077-346da0668c29)/$value",
     "type": "optical"
+  },
+  "Copernicus:b347b617-324f-46de-bdb5-c57d10ccf197": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:09:44.680730Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(b347b617-324f-46de-bdb5-c57d10ccf197)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            121.355316,
+            46.633099
+          ],
+          [
+            121.831551,
+            48.248116
+          ],
+          [
+            118.391266,
+            48.647018
+          ],
+          [
+            118.022484,
+            47.030899
+          ],
+          [
+            121.355316,
+            46.633099
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "b347b617-324f-46de-bdb5-c57d10ccf197",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_SLC__1SDV_20261130T220944_20261130T221011_010572_015254_7FF5.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(b347b617-324f-46de-bdb5-c57d10ccf197)",
+    "name": "S1C_IW_SLC__1SDV_20261130T220944_20261130T221011_010572_015254_7FF5.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(e4cb14e7-4707-4206-9f52-b8e0d767b55f)/$value",
+    "type": "SAR"
   },
   "Copernicus:b34d9f48-1823-486d-a963-95f56fd2a2d4": {
     "cloud_cover": null,
@@ -2242902,6 +2245800,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(803d878f-ecdd-402f-b2b9-4847f7f1faec)/$value",
     "type": "optical"
+  },
+  "Copernicus:b53d1fae-0546-4883-b902-c526561e1622": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:11:23.980544Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(b53d1fae-0546-4883-b902-c526561e1622)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            119.712982,
+            40.620319
+          ],
+          [
+            120.149086,
+            42.29834
+          ],
+          [
+            117.06768,
+            42.694939
+          ],
+          [
+            116.713501,
+            41.01757
+          ],
+          [
+            119.712982,
+            40.620319
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "b53d1fae-0546-4883-b902-c526561e1622",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_SLC__1SDV_20261130T221123_20261130T221151_010572_015254_63CA.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(b53d1fae-0546-4883-b902-c526561e1622)",
+    "name": "S1C_IW_SLC__1SDV_20261130T221123_20261130T221151_010572_015254_63CA.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(cf3b79d0-a6ad-4e5a-848e-03371bfa7737)/$value",
+    "type": "SAR"
   },
   "Copernicus:b53f322f-c9de-4428-9cb0-605d46c03a2e": {
     "cloud_cover": 15.929933,
@@ -2525311,6 +2528255,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(1a0de47a-0757-4f9a-a4a6-1197fd551895)/$value",
     "type": "optical"
   },
+  "Copernicus:cc5b8c7a-57f3-4366-9247-f9f7eddbab5f": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:10:09.505683Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(cc5b8c7a-57f3-4366-9247-f9f7eddbab5f)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            120.930313,
+            45.146015
+          ],
+          [
+            121.390472,
+            46.762283
+          ],
+          [
+            118.050232,
+            47.159996
+          ],
+          [
+            117.689461,
+            45.543129
+          ],
+          [
+            120.930313,
+            45.146015
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "cc5b8c7a-57f3-4366-9247-f9f7eddbab5f",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_SLC__1SDV_20261130T221009_20261130T221036_010572_015254_D57B.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(cc5b8c7a-57f3-4366-9247-f9f7eddbab5f)",
+    "name": "S1C_IW_SLC__1SDV_20261130T221009_20261130T221036_010572_015254_D57B.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(d33a9089-8408-48ff-83f5-d7787ee31dc6)/$value",
+    "type": "SAR"
+  },
   "Copernicus:cc5c2b07-cb69-4d53-b3c0-cb4a48d44c0a": {
     "cloud_cover": 90.839456696489,
     "datetime": "2026-11-15T04:10:31.025000Z",
@@ -2579459,6 +2582449,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(4ec49cff-d487-43f0-932c-32c60135c5cb)/$value",
     "type": "SAR"
   },
+  "Copernicus:d05438eb-be14-425a-bdf4-f6240515ae3b": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:48:36.753623Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(d05438eb-be14-425a-bdf4-f6240515ae3b)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            96.522751,
+            46.177574
+          ],
+          [
+            96.99527,
+            47.79987
+          ],
+          [
+            93.607025,
+            48.195686
+          ],
+          [
+            93.239189,
+            46.572464
+          ],
+          [
+            96.522751,
+            46.177574
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "d05438eb-be14-425a-bdf4-f6240515ae3b",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_SLC__1SDV_20261130T234836_20261130T234903_010573_01525A_0162.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(d05438eb-be14-425a-bdf4-f6240515ae3b)",
+    "name": "S1C_IW_SLC__1SDV_20261130T234836_20261130T234903_010573_01525A_0162.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(a2779cee-c097-4681-abf7-5f944046e3a4)/$value",
+    "type": "SAR"
+  },
   "Copernicus:d0578ee4-b5bd-426f-9e34-adc0eae26897": {
     "cloud_cover": 100.0,
     "datetime": "2026-11-12T04:00:11.025000Z",
@@ -2594684,6 +2597720,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(e1803548-e9bc-40fe-99f0-702e288ba81f)/$value",
     "type": "optical"
+  },
+  "Copernicus:d1905ae7-eb8d-4c90-9ccd-907696a9ff54": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:48:09.310661Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(d1905ae7-eb8d-4c90-9ccd-907696a9ff54)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            94.176,
+            49.5885
+          ],
+          [
+            93.7279,
+            47.6378
+          ],
+          [
+            96.9806,
+            47.353
+          ],
+          [
+            97.557,
+            49.2984
+          ],
+          [
+            94.176,
+            49.5885
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "d1905ae7-eb8d-4c90-9ccd-907696a9ff54",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_RAW__0SDV_20261130T234809_20261130T234841_010573_01525A_D6A9.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(d1905ae7-eb8d-4c90-9ccd-907696a9ff54)",
+    "name": "S1C_IW_RAW__0SDV_20261130T234809_20261130T234841_010573_01525A_D6A9.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": null,
+    "type": "SAR"
   },
   "Copernicus:d191330a-7a19-40b6-924a-225e57f65831": {
     "cloud_cover": 85.456746991549,
@@ -2622476,6 +2625558,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(4b0d7e33-4e15-4eef-90b8-d0ea82c0a107)/$value",
     "type": "optical"
+  },
+  "Copernicus:d3e633a2-c949-40f2-8e78-87d682da6237": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:11:25.518168Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(d3e633a2-c949-40f2-8e78-87d682da6237)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            119.747948,
+            40.703247
+          ],
+          [
+            120.136162,
+            42.204433
+          ],
+          [
+            116.99247,
+            42.609055
+          ],
+          [
+            116.676491,
+            41.108864
+          ],
+          [
+            119.747948,
+            40.703247
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "d3e633a2-c949-40f2-8e78-87d682da6237",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T221125_20261130T221150_010572_015254_59A7_COG.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(d3e633a2-c949-40f2-8e78-87d682da6237)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T221125_20261130T221150_010572_015254_59A7_COG.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(3722ffdb-03dd-4725-944c-003e3ff6b0c3)/$value",
+    "type": "SAR"
   },
   "Copernicus:d3e64366-dd64-4549-adbf-5a500457f0a9": {
     "cloud_cover": 15.231386,
@@ -2656965,6 +2660093,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(d8ab536b-a9ff-441e-b1bd-7347bd984ee7)/$value",
     "type": "optical"
   },
+  "Copernicus:d6a2b510-c7c5-4e76-8b48-c5af76c0a533": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:08:05.518443Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(d6a2b510-c7c5-4e76-8b48-c5af76c0a533)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            123.25177,
+            52.679909
+          ],
+          [
+            123.773232,
+            54.171024
+          ],
+          [
+            119.780258,
+            54.585526
+          ],
+          [
+            119.396469,
+            53.091221
+          ],
+          [
+            123.25177,
+            52.679909
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "d6a2b510-c7c5-4e76-8b48-c5af76c0a533",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T220805_20261130T220830_010572_015254_4B4C.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(d6a2b510-c7c5-4e76-8b48-c5af76c0a533)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T220805_20261130T220830_010572_015254_4B4C.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(8b9ec31d-9310-439a-9841-6512be0d07aa)/$value",
+    "type": "SAR"
+  },
   "Copernicus:d6a2b712-e05d-4448-bf12-801ce263980a": {
     "cloud_cover": 54.385531,
     "datetime": "2026-11-17T03:10:11.025000Z",
@@ -2674389,6 +2677563,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(ed2e627e-ab85-4b09-aa03-de0ccfcc388a)/$value",
     "type": "optical"
   },
+  "Copernicus:d8143251-49c6-4d2c-b0a9-07f41f20379a": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:11:00.517606Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(d8143251-49c6-4d2c-b0a9-07f41f20379a)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            120.136185,
+            42.204525
+          ],
+          [
+            120.541656,
+            43.703808
+          ],
+          [
+            117.318703,
+            44.108124
+          ],
+          [
+            116.991287,
+            42.609283
+          ],
+          [
+            120.136185,
+            42.204525
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "d8143251-49c6-4d2c-b0a9-07f41f20379a",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T221100_20261130T221125_010572_015254_E4E4.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(d8143251-49c6-4d2c-b0a9-07f41f20379a)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T221100_20261130T221125_010572_015254_E4E4.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(209183d1-1961-4088-be53-1656411dc3fb)/$value",
+    "type": "SAR"
+  },
   "Copernicus:d8166afe-f2bb-4002-80c6-20e186dec349": {
     "cloud_cover": 7.08360288732,
     "datetime": "2026-11-28T02:40:31.025000Z",
@@ -2679334,6 +2682554,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(5ec38141-6467-467c-a5ad-92725fd6f7d0)/$value",
     "type": "optical"
+  },
+  "Copernicus:d8710fd0-97e8-4716-83e2-728eda9e1225": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:09:41.822151Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(d8710fd0-97e8-4716-83e2-728eda9e1225)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            118.628,
+            48.5586
+          ],
+          [
+            118.187,
+            46.6073
+          ],
+          [
+            121.376,
+            46.3248
+          ],
+          [
+            121.9384,
+            48.2713
+          ],
+          [
+            118.628,
+            48.5586
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "d8710fd0-97e8-4716-83e2-728eda9e1225",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_RAW__0SDV_20261130T220941_20261130T221014_010572_015254_D07E.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(d8710fd0-97e8-4716-83e2-728eda9e1225)",
+    "name": "S1C_IW_RAW__0SDV_20261130T220941_20261130T221014_010572_015254_D07E.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": null,
+    "type": "SAR"
   },
   "Copernicus:d874c887-1540-45a1-8719-85b31eaea54c": {
     "cloud_cover": 92.528501896145,
@@ -2702954,6 +2706220,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(264b47cf-66bf-493c-a547-4e24c4cd3074)/$value",
     "type": "optical"
+  },
+  "Copernicus:da6aa27f-55ca-47fd-8039-14f756b47205": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:08:30.518946Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(da6aa27f-55ca-47fd-8039-14f756b47205)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            122.748795,
+            51.187935
+          ],
+          [
+            123.25174,
+            52.679821
+          ],
+          [
+            119.398071,
+            53.090988
+          ],
+          [
+            119.021301,
+            51.596478
+          ],
+          [
+            122.748795,
+            51.187935
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "da6aa27f-55ca-47fd-8039-14f756b47205",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T220830_20261130T220855_010572_015254_9D71.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(da6aa27f-55ca-47fd-8039-14f756b47205)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T220830_20261130T220855_010572_015254_9D71.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(88451736-f7c1-4fee-bd20-417c4ca0a956)/$value",
+    "type": "SAR"
   },
   "Copernicus:da6d43a5-38e4-441c-b67c-4531bc036aa5": {
     "cloud_cover": 0.0,
@@ -2755791,6 +2759103,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(9ca5c8fa-b443-44ca-b177-dbb1bddf3a73)/$value",
     "type": "optical"
   },
+  "Copernicus:de969229-bf03-464c-a672-077a2e9dfcd5": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:08:29.264426Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(de969229-bf03-464c-a672-077a2e9dfcd5)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            122.735878,
+            51.137054
+          ],
+          [
+            123.275879,
+            52.754864
+          ],
+          [
+            119.479782,
+            53.160362
+          ],
+          [
+            119.077866,
+            51.539547
+          ],
+          [
+            122.735878,
+            51.137054
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "de969229-bf03-464c-a672-077a2e9dfcd5",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_SLC__1SDV_20261130T220829_20261130T220856_010572_015254_85ED.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(de969229-bf03-464c-a672-077a2e9dfcd5)",
+    "name": "S1C_IW_SLC__1SDV_20261130T220829_20261130T220856_010572_015254_85ED.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(3e56ac4d-d60d-446b-aac0-909067208cd3)/$value",
+    "type": "SAR"
+  },
   "Copernicus:de977067-3746-4fe2-b5c1-ced7f4f3469f": {
     "cloud_cover": 0.0,
     "datetime": "2026-11-16T02:49:59.024000Z",
@@ -2781051,6 +2784409,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(4642b809-826e-44c9-9bb1-a357e2579491)/$value",
     "type": "optical"
   },
+  "Copernicus:e0878cc8-466f-4cdd-aea0-d24733ba8baa": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:09:20.518496Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(e0878cc8-466f-4cdd-aea0-d24733ba8baa)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            121.812111,
+            48.198616
+          ],
+          [
+            122.272781,
+            49.693623
+          ],
+          [
+            118.664108,
+            50.10014
+          ],
+          [
+            118.310165,
+            48.603848
+          ],
+          [
+            121.812111,
+            48.198616
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "e0878cc8-466f-4cdd-aea0-d24733ba8baa",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T220920_20261130T220945_010572_015254_AE3C_COG.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(e0878cc8-466f-4cdd-aea0-d24733ba8baa)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T220920_20261130T220945_010572_015254_AE3C_COG.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(81e76397-e476-4f83-bc31-b5f53c332db9)/$value",
+    "type": "SAR"
+  },
   "Copernicus:e08859f1-dc3c-4724-936b-2084cfa3cbbf": {
     "cloud_cover": 0.005934,
     "datetime": "2026-11-22T04:00:51.025000Z",
@@ -2787780,6 +2791184,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(a983ff53-7eb7-4918-a1a0-8af721302bc2)/$value",
     "type": "optical"
+  },
+  "Copernicus:e126bdf8-8ae3-4877-bddf-2e4d89d96281": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:47:23.008029Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(e126bdf8-8ae3-4877-bddf-2e4d89d96281)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            97.878769,
+            50.717285
+          ],
+          [
+            98.373825,
+            52.209663
+          ],
+          [
+            94.593971,
+            52.615864
+          ],
+          [
+            94.220993,
+            51.121098
+          ],
+          [
+            97.878769,
+            50.717285
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "e126bdf8-8ae3-4877-bddf-2e4d89d96281",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T234723_20261130T234748_010573_01525A_710A.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(e126bdf8-8ae3-4877-bddf-2e4d89d96281)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T234723_20261130T234748_010573_01525A_710A.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(d73d6ff6-3bb0-4e9b-ba59-d53f9b4bb209)/$value",
+    "type": "SAR"
   },
   "Copernicus:e1275e27-2049-4775-b753-0539aad70514": {
     "cloud_cover": 9.132619,
@@ -2819965,6 +2823415,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(96e87124-40bc-4128-9e27-7c39c4d02681)/$value",
     "type": "optical"
   },
+  "Copernicus:e3e7766b-252d-4c62-8d71-4646313e4738": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:09:45.519027Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(e3e7766b-252d-4c62-8d71-4646313e4738)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            121.371147,
+            46.701984
+          ],
+          [
+            121.81208,
+            48.198528
+          ],
+          [
+            118.311623,
+            48.603611
+          ],
+          [
+            117.969147,
+            47.106403
+          ],
+          [
+            121.371147,
+            46.701984
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "e3e7766b-252d-4c62-8d71-4646313e4738",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T220945_20261130T221010_010572_015254_5152_COG.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(e3e7766b-252d-4c62-8d71-4646313e4738)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T220945_20261130T221010_010572_015254_5152_COG.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(86904e7f-1e17-4230-b76f-e38f139eb928)/$value",
+    "type": "SAR"
+  },
   "Copernicus:e3ea899f-a51d-4a98-9255-90f46dcf389d": {
     "cloud_cover": 0.616768,
     "datetime": "2026-11-05T05:12:31.024000Z",
@@ -2828130,6 +2831626,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(07df7966-1aea-4d75-8f54-1c7efe524096)/$value",
     "type": "optical"
+  },
+  "Copernicus:e477773f-0ad2-48af-a974-394febef93d3": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:50:18.008068Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(e477773f-0ad2-48af-a974-394febef93d3)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            94.926414,
+            40.228546
+          ],
+          [
+            95.302589,
+            41.731155
+          ],
+          [
+            92.209419,
+            42.132191
+          ],
+          [
+            91.903152,
+            40.630913
+          ],
+          [
+            94.926414,
+            40.228546
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "e477773f-0ad2-48af-a974-394febef93d3",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T235018_20261130T235043_010573_01525A_633F.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(e477773f-0ad2-48af-a974-394febef93d3)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T235018_20261130T235043_010573_01525A_633F.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(1ce0b5d7-b539-472d-880c-cccf9cff12c0)/$value",
+    "type": "SAR"
   },
   "Copernicus:e4778913-f13a-4afa-83f5-59a7e7837bd7": {
     "cloud_cover": 94.526535,
@@ -3034153,6 +3037695,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(0f364d02-90dd-4c95-a1d6-abaeae33cf0e)/$value",
     "type": "optical"
   },
+  "Copernicus:f47f375c-1605-47ad-bfa1-eff344520d57": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:50:43.007590Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(f47f375c-1605-47ad-bfa1-eff344520d57)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            94.515221,
+            38.734192
+          ],
+          [
+            94.926392,
+            40.228458
+          ],
+          [
+            91.904305,
+            40.630688
+          ],
+          [
+            91.55825,
+            39.13678
+          ],
+          [
+            94.515221,
+            38.734192
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "f47f375c-1605-47ad-bfa1-eff344520d57",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T235043_20261130T235107_010573_01525A_46A2.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(f47f375c-1605-47ad-bfa1-eff344520d57)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T235043_20261130T235107_010573_01525A_46A2.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(f367e547-d5f5-4cae-9392-f9e9c52acb9f)/$value",
+    "type": "SAR"
+  },
   "Copernicus:f48269e6-38f3-447b-96af-452f5dbe59d3": {
     "cloud_cover": 2.675512,
     "datetime": "2026-11-28T02:40:31.025000Z",
@@ -3054747,6 +3058335,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(6a656489-5852-45ba-8260-6070500b38bd)/$value",
     "type": "optical"
   },
+  "Copernicus:f5d8da7e-d67d-429a-b445-9ec2c931f084": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:08:55.517974Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(f5d8da7e-d67d-429a-b445-9ec2c931f084)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            122.272812,
+            49.693714
+          ],
+          [
+            122.748764,
+            51.187847
+          ],
+          [
+            119.022842,
+            51.596245
+          ],
+          [
+            118.662743,
+            50.100361
+          ],
+          [
+            122.272812,
+            49.693714
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "f5d8da7e-d67d-429a-b445-9ec2c931f084",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T220855_20261130T220920_010572_015254_CBA0.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(f5d8da7e-d67d-429a-b445-9ec2c931f084)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T220855_20261130T220920_010572_015254_CBA0.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(54c9754a-c2e7-428b-8ef3-cdf580ccf0ab)/$value",
+    "type": "SAR"
+  },
   "Copernicus:f5de1c99-38c1-4204-9062-bfa7f43c6052": {
     "cloud_cover": 63.0097345397,
     "datetime": "2026-11-04T02:59:01.025000Z",
@@ -3071331,6 +3074965,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(663f9d7b-0f66-4d70-bb23-23a388ee34d9)/$value",
     "type": "optical"
   },
+  "Copernicus:f724dc0d-2f15-4434-a81b-a799e5b4ca05": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:11:00.517606Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(f724dc0d-2f15-4434-a81b-a799e5b4ca05)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            120.136185,
+            42.204525
+          ],
+          [
+            120.541656,
+            43.703808
+          ],
+          [
+            117.318703,
+            44.108124
+          ],
+          [
+            116.991287,
+            42.609283
+          ],
+          [
+            120.136185,
+            42.204525
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "f724dc0d-2f15-4434-a81b-a799e5b4ca05",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T221100_20261130T221125_010572_015254_FB31_COG.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(f724dc0d-2f15-4434-a81b-a799e5b4ca05)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T221100_20261130T221125_010572_015254_FB31_COG.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(0a900dd4-998e-42a2-b90a-b6fa91f12cdd)/$value",
+    "type": "SAR"
+  },
   "Copernicus:f7267a9c-884c-4742-bd5c-21453bed0f9a": {
     "cloud_cover": 0.586186,
     "datetime": "2026-11-14T04:40:41.025000Z",
@@ -3073338,6 +3077018,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(debb6c72-9aa8-459b-a55d-35843b743f26)/$value",
     "type": "optical"
+  },
+  "Copernicus:f74bae19-6e00-466d-9612-0d6e15390e9c": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:08:51.821998Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(f74bae19-6e00-466d-9612-0d6e15390e9c)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            119.3378,
+            51.5678
+          ],
+          [
+            118.8734,
+            49.6181
+          ],
+          [
+            122.2553,
+            49.3279
+          ],
+          [
+            122.8624,
+            51.2713
+          ],
+          [
+            119.3378,
+            51.5678
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "f74bae19-6e00-466d-9612-0d6e15390e9c",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_RAW__0SDV_20261130T220851_20261130T220924_010572_015254_BBD0.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(f74bae19-6e00-466d-9612-0d6e15390e9c)",
+    "name": "S1C_IW_RAW__0SDV_20261130T220851_20261130T220924_010572_015254_BBD0.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": null,
+    "type": "SAR"
   },
   "Copernicus:f74c23c9-456f-4980-a0e1-60fe92401cf9": {
     "cloud_cover": 98.053352132367,
@@ -3092367,6 +3096093,52 @@
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(7c2250bf-8bf4-4689-ac76-b8f9666d26d9)/$value",
     "type": "optical"
   },
+  "Copernicus:f8d636d7-2e05-4080-acf0-082f2778bf0e": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:50:17.001047Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(f8d636d7-2e05-4080-acf0-082f2778bf0e)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            94.909416,
+            40.171242
+          ],
+          [
+            95.326477,
+            41.790447
+          ],
+          [
+            92.285141,
+            42.185345
+          ],
+          [
+            91.944878,
+            40.566872
+          ],
+          [
+            94.909416,
+            40.171242
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "f8d636d7-2e05-4080-acf0-082f2778bf0e",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_SLC__1SDV_20261130T235017_20261130T235043_010573_01525A_15B7.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(f8d636d7-2e05-4080-acf0-082f2778bf0e)",
+    "name": "S1C_IW_SLC__1SDV_20261130T235017_20261130T235043_010573_01525A_15B7.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(6af53fca-76d9-425c-82e9-ebfd5553c982)/$value",
+    "type": "SAR"
+  },
   "Copernicus:f8d674b5-2b0e-4d20-b818-331a30979e8d": {
     "cloud_cover": 99.852249992535,
     "datetime": "2026-11-22T03:21:41.024000Z",
@@ -3104034,6 +3107806,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(07667082-2d02-43fd-ab07-1119bb4a4ef4)/$value",
     "type": "optical"
+  },
+  "Copernicus:f9ba3b32-901b-4ec3-9107-f8f97697ac78": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T22:11:21.823097Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(f9ba3b32-901b-4ec3-9107-f8f97697ac78)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            117.3038,
+            42.5332
+          ],
+          [
+            116.8946,
+            40.5792
+          ],
+          [
+            119.7774,
+            40.3065
+          ],
+          [
+            120.2758,
+            42.2579
+          ],
+          [
+            117.3038,
+            42.5332
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "f9ba3b32-901b-4ec3-9107-f8f97697ac78",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_RAW__0SDV_20261130T221121_20261130T221154_010572_015254_35B4.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(f9ba3b32-901b-4ec3-9107-f8f97697ac78)",
+    "name": "S1C_IW_RAW__0SDV_20261130T221121_20261130T221154_010572_015254_35B4.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": null,
+    "type": "SAR"
   },
   "Copernicus:f9ba8164-008c-44c4-9ed8-c554d76c7969": {
     "cloud_cover": 0.227522,
@@ -3117628,6 +3121446,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(5cb89987-b460-4188-ac37-b75a43e517c6)/$value",
     "type": "optical"
+  },
+  "Copernicus:faf68af5-2ee9-486d-8dd7-7dd5dc6b853c": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:48:13.007170Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(faf68af5-2ee9-486d-8dd7-7dd5dc6b853c)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            96.951248,
+            47.727734
+          ],
+          [
+            97.406487,
+            49.223038
+          ],
+          [
+            93.863518,
+            49.624939
+          ],
+          [
+            93.511253,
+            48.128548
+          ],
+          [
+            96.951248,
+            47.727734
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "faf68af5-2ee9-486d-8dd7-7dd5dc6b853c",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_GRDH_1SDV_20261130T234813_20261130T234838_010573_01525A_0790.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(faf68af5-2ee9-486d-8dd7-7dd5dc6b853c)",
+    "name": "S1C_IW_GRDH_1SDV_20261130T234813_20261130T234838_010573_01525A_0790.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(4888061a-cc24-4d0f-8bd3-662619b4feb6)/$value",
+    "type": "SAR"
   },
   "Copernicus:faf73721-8cbd-460b-9027-20dd2d14137e": {
     "cloud_cover": 1.103293602706,
@@ -3137198,6 +3141062,52 @@
     "source": "Copernicus",
     "thumbnail_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Assets(36606c76-69f3-4e7c-af88-e82b4086efac)/$value",
     "type": "optical"
+  },
+  "Copernicus:fca5c6b6-c08f-4c23-9177-f4acb1e54b10": {
+    "cloud_cover": null,
+    "datetime": "2026-11-30T23:49:49.311348Z",
+    "download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(fca5c6b6-c08f-4c23-9177-f4acb1e54b10)/$value",
+    "first_seen": "2026-12-03T21:04:47.220258+00:00",
+    "footprint": {
+      "coordinates": [
+        [
+          [
+            92.8335,
+            43.5649
+          ],
+          [
+            92.4202,
+            41.6115
+          ],
+          [
+            95.3501,
+            41.3376
+          ],
+          [
+            95.8573,
+            43.2882
+          ],
+          [
+            92.8335,
+            43.5649
+          ]
+        ]
+      ],
+      "type": "Polygon"
+    },
+    "id": "fca5c6b6-c08f-4c23-9177-f4acb1e54b10",
+    "links": [
+      {
+        "label": "Copernicus Browserで開く",
+        "url": "https://browser.dataspace.copernicus.eu/?zoom=8&product=S1C_IW_RAW__0SDV_20261130T234949_20261130T235021_010573_01525A_53D6.SAFE"
+      }
+    ],
+    "metadata_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products(fca5c6b6-c08f-4c23-9177-f4acb1e54b10)",
+    "name": "S1C_IW_RAW__0SDV_20261130T234949_20261130T235021_010573_01525A_53D6.SAFE",
+    "sensor": "Sentinel-1",
+    "source": "Copernicus",
+    "thumbnail_url": null,
+    "type": "SAR"
   },
   "Copernicus:fca5ff3f-b2ce-4c4a-bfb1-4eb8eed4a8fa": {
     "cloud_cover": 10.29622,
